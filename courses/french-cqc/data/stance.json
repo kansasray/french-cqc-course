@@ -1,0 +1,52 @@
+{
+  "conditions": [
+    {
+      "unit": "concept-1",
+      "name": "等比例原則是不是 TIOR 的核心設計",
+      "evidence_grade": "official",
+      "summary": "軍事體育學院官方頻道的 TIOR 定義影片描述明講：回應要依對手發動攻擊的強度與暴力程度分級調整。楓丹白露官方示範影片也連續呈現從輕度控制到重度制伏的分階流程，對應同一原則。",
+      "key_findings": [
+        "軍事體育學院官方頻道影片描述（79bgPIYTNSI）寫明 TIOR 依「對手發動攻擊的強度與暴力程度」分級調整回應層級",
+        "楓丹白露 TIOR 示範影片（gpzatT_mBHM）連續呈現從輕度控制（架開、壓制）到重度制伏（過肩、地面控制）的分階流程，對應同一原則"
+      ],
+      "caveats": "本課原先把 Légifrance 公告的 37519 號訓令當成這條原則的法源，查證後發現那份文件標題是《C4 高強度戰鬥近身格鬥訓練訓令》（INSTRUCTION N° 272286/DEF/RH-AT/SDF，2013 年公告），規範的是 C4（放寬打擊部位限制的那一套），不是 TIOR，也不是一般性的使用武力準則；訓令全文因網站有 Cloudflare 保護無法查證，不確定內文是否另有等比例條文。這裡已改採上述兩支官方影片的描述與畫面當作直接依據，Légifrance 連結僅留作訓令確實存在的背景參考。",
+      "url": "https://www.legifrance.gouv.fr/circulaire/id/37519"
+    },
+    {
+      "unit": "concept-2",
+      "name": "看完這門課的影片，能學會近身格鬥嗎",
+      "evidence_grade": "limitation",
+      "summary": "影片能講解招式原理與適用情境，講不了對抗中的距離感、力道回饋跟臨場判斷。這幾樣只有在合格教練監督與安全防護下的實際對練才學得到。",
+      "key_findings": [
+        "法軍受訓官兵的 TIOR／C4 訓練是數週到數月的實體課程，不是一支影片能取代的份量",
+        "近身格鬥牽涉真實傷害風險，沒有教練監督下自行練習容易養成錯誤習慣"
+      ],
+      "caveats": "課程刻意避免任何鼓勵自行對練的用詞。想實際學，去找合格教練與合法場域。"
+    },
+    {
+      "unit": "concept-3",
+      "name": "TIOR 是不是已經被 C4 取代",
+      "evidence_grade": "general",
+      "summary": "官方來源確認的是「補強」而不是「取代」：92e 步兵團官方頻道的影片描述寫明「TIOR 最近由 C4 補強，C4 對特種部隊與步兵更具攻擊性與主動性」。法國陸軍官方網站介紹 C4 訓練的頁面通篇使用 C4、沒有出現 TIOR，但這只能說明官網目前的宣傳重心，不是明講 TIOR 已經停用。「TIOR 將於 2026 年全面被 C4 取代」這個更明確的說法，本課只在維基百科查到，沒有找到對應的官方公告。",
+      "key_findings": [
+        "92e 步兵團官方頻道 2021 年影片描述原文是「Le TIOR a été récemment complété par le C4」（TIOR 最近由 C4 補強），用詞是補強，不是取代",
+        "terre.defense.gouv.fr（2025-11-17 查證）介紹 C4 訓練的官方頁面通篇使用 C4，沒有出現 TIOR 字樣——但這是從缺席推論，不是官方明講取代的證據",
+        "「Les TIOR vont disparaître de l'armée de terre en 2026 au profit du C4」（TIOR 將於 2026 年從陸軍消失，由 C4 取代）只在 fr.wikipedia 的 TIOR 條目查得到；且該條目這句話本身也被維基百科自己標記為「需要來源」（réf. nécessaire，2025 年 8 月標記），沒有找到對應的法軍官方公告"
+      ],
+      "caveats": "沒有單一官方公告寫明全面轉換的確切日期或範圍，本課因此把分級從「official」降為「general」：補強關係是官方來源確認的，但 2026 年全面取代的時間點只有非官方的次級來源、而且該來源自己都標記待查證。92e 步兵團原始影片即 CH1 收錄的〈部隊訓練實況與 TIOR、C4 的關係〉單元主課，描述原文可在該影片頁查證；「2026 取代」一句見 fr.wikipedia 的 Technique d'intervention opérationnelle rapprochée 條目。",
+      "url": "https://www.terre.defense.gouv.fr/503e-rt/actualites/entrainement-c4"
+    },
+    {
+      "unit": "concept-4",
+      "name": "城鎮作戰該動態突入還是慎重清房，哪個才對",
+      "evidence_grade": "contested",
+      "summary": "課程收錄的教學來源分屬兩種取向：一種主張快速突破、以速度壓制對手的反應時間；另一種主張逐步確認、以降低風險為優先。兩種取向各自都有現役與退役教官在教，沒有哪一派被官方文件定於一尊。",
+      "key_findings": [
+        "CH7 收錄的 Task & Purpose 報導對照美式 MOUT 與英式 FIBUA 兩套清房方法論的差異，並指出哪一種比較好本身沒有公認答案",
+        "課程收錄的多支 CQB 教學影片節奏不一，強調速度的示範跟強調逐步確認的示範都有，來源都是專業教官"
+      ],
+      "caveats": "選哪一種取決於任務型態、對手意圖與可用兵力，這是戰術判斷，不是能分對錯的知識問題。本課呈現兩種取向，不代替讀者選邊。",
+      "url": "https://www.youtube.com/watch?v=g-H6p9SsATk"
+    }
+  ]
+}

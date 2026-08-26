@@ -1,0 +1,95 @@
+{
+  "chapter": "CH2",
+  "title": "TIOR：防衛與控制技術",
+  "units": [
+    {
+      "id": "ch2-u1",
+      "name": "徒手基本功與距離控制",
+      "type": "technique",
+      "assessment": "看完後你要能：示範或口述至少兩個徒手基本功動作（移動步法、前滾翻、後滾翻）的目的，以及它們怎麼幫助在近身距離內維持平衡；說出 CENTAC 訓練中心影片裡提到，一次輪訓大約動員多少官兵、模擬哪種規模的作戰場景；比較新兵版與資深教官版的近身訓練畫面，指出兩者在動作熟練度上的明顯差異。",
+      "lesson": {
+        "title": "Les fondamentaux du combat rapproché",
+        "channel": "French Foreign Legion",
+        "url": "https://www.youtube.com/watch?v=IR4WJrCQCwI",
+        "duration": "10:39",
+        "why": "外籍兵團官方頻道發布，是 Major Gérald「戰鬥員體能與運動準備」系列的第四集，附官方章節標記，可以直接跳段落看：0:00–0:36 開場、0:36–1:50 近身格鬥基本功、1:50–4:46 移動步法、4:46–7:00 前滾翻、7:00–9:44 後滾翻、9:44–10:39 結語。核心重點是距離控制：法語原聲搭配教官親自示範每個動作的重心與著地方式，就算聽不懂口令，跟著章節標題對照畫面也能抓到每段在教什麼。"
+      },
+      "drills": [
+        {
+          "name": "CENTAC 戰鬥訓練中心實況",
+          "en": "CENTAC, le centre d'entraînement au combat",
+          "kind": "training",
+          "target": "基本功怎麼被用在整合性、大規模的作戰訓練場景裡，而不只是單兵動作",
+          "dose": "陸軍官方頻道 2025 年發布。CENTAC（第一獵兵營戰鬥訓練中心）是法軍聯兵作戰的整合訓練場，影片描述提到每年輪訓動員最多約 900 名官兵，含戰鬥模擬、戰術分析與實地演練。放在這裡是要把上一支的徒手基本功接回「這些基本功最終要用在多大規模的場景」，是規模對照，不是替代主課。全片 5 分 28 秒；看完要能說出影片描述裡提到單次輪訓動員的官兵人數量級。",
+          "title": "CENTAC, le centre d'entraînement au combat",
+          "channel": "Armée de Terre",
+          "url": "https://www.youtube.com/watch?v=09f7nB8RT2c",
+          "duration": "5:28"
+        },
+        {
+          "name": "新兵第一次近身戰鬥訓練",
+          "en": "PREMIERS PAS DANS L'ARMÉE DE TERRE | ÉPISODE 3",
+          "kind": "training",
+          "target": "剛入伍的新兵第一次接觸近身格鬥訓練時的實際樣貌，對照資深教官的熟練動作",
+          "dose": "陸軍招募官方頻道的紀實系列，跟拍兩名新兵在 CFIM（列兵基礎訓練中心）的受訓過程，影片描述明確包含「entrainement au combat」（戰鬥訓練）。這支不是專門的 TIOR 教學片，是招募性質的生活紀實，近身格鬥只占片中一段，沒有官方章節標記，需要自己抓段落，提供一個「生手版本」的對照組。全片 9 分 56 秒，近身格鬥段落只是其中一部分（其餘是紮營、行軍），快轉抓格鬥訓練畫面即可；看完要能說出新兵版動作跟前面兩支影片比，明顯生疏在哪裡。",
+          "title": "PREMIERS PAS DANS L'ARMÉE DE TERRE | ÉPISODE 3",
+          "channel": "Recrutement armée de Terre",
+          "url": "https://www.youtube.com/watch?v=D24e33FKUHY",
+          "duration": "9:56"
+        }
+      ]
+    },
+    {
+      "id": "ch2-u2",
+      "name": "擒拿與制伏：Major Gérald 教學系列",
+      "type": "technique",
+      "assessment": "看完後你要能：說出 Major Gérald 在兩支影片裡分別扮演的角色（親自受教官訓練，或督導其他教官受訓）；指出第 1 外籍騎兵團教官班影片裡，學員在示範擒拿制伏動作前，片頭提醒他們要先做的兩件事；比較官方頻道與媒體專訪兩種來源，講同一位教官時內容側重點有什麼不同。",
+      "lesson": {
+        "title": "Formation combat TIOR avec le #MajorGerald",
+        "channel": "French Foreign Legion",
+        "url": "https://www.youtube.com/watch?v=6y4h00DAcR4",
+        "duration": "8:54",
+        "why": "外籍兵團官方頻道發布，片長 8 分 54 秒，沒有官方章節標記。內容是 Major Gérald 督導第 1 外籍騎兵團的「TIOR 教官」（moniteurs）受訓過程。受訓對象是即將成為教官的資深士兵，不是初學者，動作示範的完整度與速度都比前一個單元高。片頭提醒學員「穿好護具、確實熱身、擺好架式」，這是訓練安全的基本準備，跟等比例原則是兩件不同的事——安全準備管的是訓練傷害風險，等比例原則管的是回應威脅的強度分級。法語原聲，但護具穿戴與對抗過程用畫面就看得懂。"
+      },
+      "drills": [
+        {
+          "name": "外籍兵團開放日：Major Gérald 專訪",
+          "en": "Major Gérald : Entraînement & combats à la Légion étrangère",
+          "kind": "footage",
+          "target": "從媒體視角側寫同一位教官，補主課沒有的個人背景與訓練理念",
+          "dose": "法國知名格鬥雜誌官方頻道的專訪紀實，前往外籍兵團第 13 半旅在拉扎克高原（Larzac）的開放日拍攝，主題是紀念卡梅隆與比爾哈凱姆兩場戰役。片頭約 1 分鐘是頻道置入的 MyHeritage 家族尋根服務廣告，跟內容主題無關，可以跳過。片長 41 分 26 秒，是本課收錄影片裡最長的一支，建議當背景補充分次看，不用一次看完；媒體視角能補足官方頻道通常不會呈現的教官個人故事與訓練理念，但同一個原因也代表內容比較不聚焦技術細節，看的時候心態上要當作「人物側寫」而不是「教學片」。看完你要能說出這支跟主課相比，多提供了哪一種主課沒有的資訊。",
+          "title": "Major Gérald : Entraînement & combats à la Légion étrangère",
+          "channel": "Karaté Bushido Officiel",
+          "url": "https://www.youtube.com/watch?v=DcLnP4DJsZk",
+          "duration": "41:26"
+        }
+      ]
+    },
+    {
+      "id": "ch2-u3",
+      "name": "延伸視角：媒體報導與憲兵培訓中的近戰訓練現況",
+      "type": "technique",
+      "assessment": "看完後你要能：說出 TF1 新聞報導裡，法軍為什麼要重新加強壕溝與地下戰的近身訓練（對照哪些現實衝突）；解釋憲兵（Gendarmerie）與陸軍在近身控制術上使用不同名稱系統（MSAA 對 TIOR）的原因；指出這支憲兵養成影片來自考試補習頻道而非官方憲兵頻道，判斷這對內容可信度的影響。",
+      "lesson": {
+        "title": "Soldats Français : le retour de l'entrainement dans les tranchées",
+        "channel": "TF1 INFO",
+        "url": "https://www.youtube.com/watch?v=I1FsGZUIK3M",
+        "duration": "4:03",
+        "why": "法國主流電視台 TF1 的新聞報導，片長 4 分 03 秒，沒有官方章節標記。內容重點是法軍因應烏克蘭與加薩等現行衝突的型態，重新加強壕溝戰與地下戰（souterrain）的近身訓練，記者跟拍大東部地區（Grand Est）的訓練場景。放在這個延伸單元，是提供一個「TIOR 之外，近身戰鬥訓練這個大主題目前在法軍受重視程度」的媒體視角，跟 CH1、CH2 前面幾支的官方視角互相對照。這支也是為了誠實交代一個供給缺口：針對「器械與武器保留」（protection de l'arme、désarmement）這個更窄的技術主題，用「TIOR protection de l'arme」「combat rapproché armée française conservation de l'arme」「armée de terre défense arme de poing corps à corps」等關鍵字搜過 YouTube，只找到民間格鬥頻道、警用裝備分類介紹與 C4 相關影片（C4 已歸另一章使用），沒有查到法軍官方或可信教官來源的專屬武器保留教學片，所以這個單元改用鄰近主題的可信內容替代，不強塞不相關的搜尋結果。"
+      },
+      "drills": [
+        {
+          "name": "憲兵培訓路徑：另一套控制術命名系統",
+          "en": "Devenir Gendarme - La formation en école de gendarmerie",
+          "kind": "doctrine",
+          "target": "憲兵（Gendarmerie）自己的近身控制術系統 MSAA 跟陸軍 TIOR 的關係與命名差異，作為機構對照",
+          "dose": "這支來自法國一間公職考試補習班的自製頻道，不是官方憲兵頻道，影片本身也帶有招生目的，可信度要打折看待。放進來的原因是：憲兵版的近身控制術系統（MSAA，近身逮捕與制伏術）在 YouTube 上完全查不到官方或教官來源的專屬教學片，這支至少提供了憲兵養成教育流程的正確框架（通過 SOG 考試後進入憲兵學校受訓），可以知道 MSAA 訓練落在整條養成路徑的哪個位置，但不能拿它當 MSAA 技術本身的示範來看，跟主課的媒體報導一樣都只是輔助脈絡，不是技術教學。全片 3 分 50 秒；看完要能說出憲兵學校養成流程裡，哪個階段對應陸軍的 TIOR 教官培訓。",
+          "title": "Devenir Gendarme - La formation en école de gendarmerie",
+          "channel": "EFM Fonction Publique : Prépas Concours à distance",
+          "url": "https://www.youtube.com/watch?v=cG02G-lkEv0",
+          "duration": "3:50"
+        }
+      ]
+    }
+  ]
+}

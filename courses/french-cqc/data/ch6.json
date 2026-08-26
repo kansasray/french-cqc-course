@@ -1,0 +1,106 @@
+{
+  "chapter": "CH6",
+  "title": "法軍城鎮作戰與 CENZUB",
+  "units": [
+    {
+      "id": "ch6-u1",
+      "name": "CENZUB 訓練中心：設施與定位",
+      "type": "training",
+      "assessment": "看完後說出 CENZUB 為什麼要蓋在西松訥（Sissonne）這個地點、CERBERE 系統即時監控靠的是哪些工具（互動地圖、攝影機、模擬特效），以及對抗部隊 Forad 在訓練裡扮演什麼角色。這個單元是觀察導向，重點放在記住訓練中心的設計邏輯，不要求判斷戰術對錯。",
+      "lesson": {
+        "title": "Découvrez le CENZUB-94e RI : un centre unique de combat urbain à Sissonne en Hauts-de-France !",
+        "channel": "Région Hauts-de-France",
+        "url": "https://www.youtube.com/watch?v=xTuziV-cPao",
+        "duration": "2:03",
+        "why": "法國上法蘭西大區（Région Hauts-de-France）官方頻道製作，2 分 03 秒，2022 年 1 月上傳，15262 次觀看。內容是帶大家參觀 CENZUB-94e RI（城鎮戰行動訓練中心）這個設施，片長雖短但是官方地方政府製作，可信度高，適合當認識這個訓練中心的第一支片。CENZUB 位於西松訥（Sissonne），是法軍高強度城鎮戰訓練的核心基地，隸屬第 94 步兵團。全片法語發音，重點是先建立「這個訓練中心長什麼樣子、在哪裡」的畫面印象，細節留給後面陸軍官方影片補完。"
+      },
+      "drills": [
+        {
+          "name": "CENZUB 訓練系統介紹",
+          "en": "CENZUB training systems overview",
+          "kind": "footage",
+          "target": "CERBERE 監控系統、對抗部隊 Forad、機器人與無人機等訓練設施",
+          "dose": "法國陸軍官方頻道 2025 年 2 月上傳，7 分 45 秒，60648 次觀看。看完後列出 CERBERE 系統做的事（即時定位追蹤、攝影機記錄、煙霧與音效等模擬特效），以及 Forad 使用的裝備（AMX-30 戰車排、配 12.7mm 機槍的 Probot 機器人、具備火力支援能力的 Avatar 武裝無人機）。",
+          "title": "CENZUB, au cœur de l'entraînement urbain",
+          "channel": "Armée de Terre",
+          "url": "https://www.youtube.com/watch?v=Ss9EenM_XNg",
+          "duration": "7:45"
+        },
+        {
+          "name": "參謀總長視察 CENZUB",
+          "en": "Chief of Defence Staff visit to CENZUB",
+          "kind": "footage",
+          "target": "2018 年參謀總長 Lecointre 視察 CENZUB 的官方報導片段",
+          "dose": "頻道「Armée française - Opérations militaires」是轉載彙整法軍內容的帳號，不是法國陸軍官方頻道本身，2018 年 9 月上傳，3 分 26 秒，18828 次觀看。看完後說出視察報導裡提到參謀總長接觸了訓練現場的哪個環節。",
+          "title": "[CEMA] Immersion au CENZUB, le Centre d’entraînement aux actions en zone urbaine",
+          "channel": "Armée française - Opérations militaires",
+          "url": "https://www.youtube.com/watch?v=smWMzgyK0Ko",
+          "duration": "3:26"
+        },
+        {
+          "name": "國防部長視察與 CENZUB 定位",
+          "en": "Defence Minister visit and CENZUB's strategic role",
+          "kind": "briefing",
+          "target": "CENZUB 在法國軍事規劃裡的定位：訓練諸兵種合成戰術分隊（SGTIA）",
+          "dose": "法國國防部官方影片，2013 年 9 月上傳，3 分 06 秒，36144 次觀看，年代較舊。看完後說出 SGTIA 是以步兵還是裝甲為主的合成分隊、CENZUB 訓練的對象是哪一種戰術分隊，以及當時國防部長把 CENZUB 列在軍事規劃的什麼優先項目下。",
+          "title": "le Cenzub, au cœur de la future programmation militaire",
+          "channel": "Ministère des Armées et des Anciens combattants",
+          "url": "https://www.youtube.com/watch?v=fJRBy24a9M8",
+          "duration": "3:06"
+        }
+      ]
+    },
+    {
+      "id": "ch6-u2",
+      "name": "JDEF 官方節目：城鎮戰鬥實況與未來",
+      "type": "training",
+      "assessment": "看完 JDEF 這兩支後，整理出城鎮戰對士兵造成哪些挑戰（影片裡點名的城市包括史達林格勒、馬里烏波爾、巴赫姆特、塞拉耶佛、格羅茲尼、加奧、摩蘇爾、拉卡），再比較第二支談的『陸軍未來戰鬥』跟第一支的城鎮戰場景銜接在哪裡。",
+      "lesson": {
+        "title": "Combattre en ville (#JDEF)",
+        "channel": "Ministère des Armées et des Anciens combattants",
+        "url": "https://www.youtube.com/watch?v=iGZn7_MedVE",
+        "duration": "28:27",
+        "why": "法國國防部官方節目《Journal de la Défense》（JDEF）的一集，2023 年 11 月上傳，28 分 27 秒，50703 次觀看。片名直譯是「在城裡戰鬥」，開場先點出一連串真實發生過城鎮戰的城市名稱（史達林格勒、馬里烏波爾、巴赫姆特、塞拉耶佛、格羅茲尼、加奧、摩蘇爾、拉卡），再訪談參與過城鎮戰的軍人與平民，講述他們在城市裡作戰的經歷。這是國防部官方製作的報導／紀錄型節目，內容以訪談與演訓、資料畫面剪輯為主，不是逐步教學片，也不是戰場實況記錄，但完整解釋了「為什麼城鎮戰特別難打」的背景脈絡，可以當作法軍投入 CENZUB 訓練資源的動機說明。全片法語發音，沒有分章節標記，時間較長建議分段看。"
+      },
+      "drills": [
+        {
+          "name": "JDEF：陸軍的未來戰鬥",
+          "en": "JDEF: the French Army's future combat",
+          "kind": "briefing",
+          "target": "高強度衝突、混合威脅、數位化三個環境變化對地面部隊訓練的影響",
+          "dose": "同樣是國防部官方 JDEF 節目，2025 年 9 月上傳，24 分 18 秒，228035 次觀看，主題比城鎮戰更廣。看完後說出影片點名的三個環境變化（高強度衝突、混合威脅、數位革命）裡，哪一個跟 CENZUB 的城鎮戰訓練關聯最直接，並講出理由。",
+          "title": "Le combat du futur de l'armée de Terre (#JDEF)",
+          "channel": "Ministère des Armées et des Anciens combattants",
+          "url": "https://www.youtube.com/watch?v=tQzLcz_CdhU",
+          "duration": "24:18"
+        }
+      ]
+    },
+    {
+      "id": "ch6-u3",
+      "name": "16e BCP 在 CENZUB 的演訓實錄",
+      "type": "training",
+      "assessment": "看完後說出對抗部隊 Forad 在 16e BCP 輪訓裡的角色設定，為什麼影片裡強調「要讓自己輸，才能讓受訓部隊贏」，以及為什麼班長（chef de groupe）的回報準確度，在缺乏視覺聯繫的城鎮戰場景裡特別重要。",
+      "lesson": {
+        "title": "Combat en zone urbaine - Immersion avec le 16e BCP au CENZUB-94e RI",
+        "channel": "Armée de Terre",
+        "url": "https://www.youtube.com/watch?v=bDdG8JhG3CA",
+        "duration": "3:13",
+        "why": "法國陸軍官方頻道 2021 年 1 月上傳，3 分 13 秒，121134 次觀看。內容跟拍第 16 獵兵營（16e BCP）在 CENZUB-94e RI 進駐兩週受訓的過程，對手是 CENZUB 常駐的對抗部隊 Forad（一支專門扮演敵軍、每天都在訓練中心裡作戰的合成兵科連隊，靠反覆演練跟輪調累積經驗）。片子提到一個具體訓練設計：受訓部隊每場戰鬥至少打兩次，第一次讓連長脫離部隊行動，只能透過班長回報跟無線電通聯掌握戰況，藉此檢驗回報的準確度；片尾點出城鎮戰場常常沒有視覺聯繫，班長的回報就是連長在戰場上的眼睛。這是官方頻道少見把訓練設計邏輯講清楚的一支，適合當這個單元的核心片。全片法語發音，陸軍官網有更詳細的圖文報導連結在描述欄。"
+      },
+      "drills": [
+        {
+          "name": "16e BCP 城鎮戰訓練紀實（地方媒體）",
+          "en": "16th BCP urban combat training footage (local production)",
+          "kind": "footage",
+          "target": "地方媒體拍攝的 16e BCP 城鎮戰專業訓練紀實",
+          "dose": "製作單位是 Mosaïk Cristal（法國地方影視製作公司，導演具名 Yannick Suhr），不是法國陸軍官方帳號，2020 年 10 月上傳，2 分 17 秒，25441 次觀看。看完後跟主課（陸軍官方拍攝的 16e BCP 演訓紀實）對照，確認兩支講的是不是同一支部隊在同一個訓練中心的演訓畫面，差異在拍攝視角還是內容本身。",
+          "title": "En combat urbain avec le 16ème BCP",
+          "channel": "Mosaïk Cristal",
+          "url": "https://www.youtube.com/watch?v=3yRyv_dcnqk",
+          "duration": "2:17"
+        }
+      ]
+    }
+  ]
+}

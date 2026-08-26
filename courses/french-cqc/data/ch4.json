@@ -1,0 +1,95 @@
+{
+  "chapter": "CH4",
+  "title": "C4 實戰：全副武裝格鬥與持槍近戰",
+  "units": [
+    {
+      "id": "ch4-u1",
+      "name": "持槍近戰基本功：Major Gérald 教學標竿",
+      "type": "technique",
+      "assessment": "能不看影片複述持槍近戰的至少兩個基本原則（例如倒地與翻滾時如何持續護住武器、避免武器被對手奪取或阻礙自己動作），並能指出這跟純徒手格鬥的差異在哪裡，不是只能說「拿槍打架比較危險」這種空話。",
+      "lesson": {
+        "title": "Les fondamentaux du combat rapproché avec une arme — Major Gérald",
+        "channel": "Légion étrangère",
+        "url": "https://www.youtube.com/watch?v=OtjyCTUk-Gg",
+        "duration": "13:40",
+        "why": "外籍兵團官方頻道 2025-12-04 上架，片長 13 分 40 秒，由 Major Gérald 親自示範持槍近戰基本功，逐一拆解倒地、前後翻滾同時護槍的動作。這是本章「全副武裝格鬥與持槍近戰」直接對應的示範片：同一位教官、同一套動作邏輯，徒手格鬥基本功收在 CH2，持槍版本收在這裡，兩支合看才是完整的「近戰體系怎麼從徒手延伸到持槍」。累積 102,218 次觀看。"
+      },
+      "drills": [
+        {
+          "name": "跨體系對照：美軍 Combatives 訓練概念（非法軍體系）",
+          "en": "Cross-system comparison: U.S. Army Combatives training concept (not French doctrine)",
+          "kind": "doctrine",
+          "target": "用另一個國家的近戰訓練哲學當對照，看清楚 C4 的特色是相對於什麼而言的特色",
+          "dose": "非法軍體系，跨體系對照用。美國陸軍官方招募頻道 GoArmy 2025-08-26 上架，由 Anderson 少校講解美軍近戰訓練（Combatives）的教學方式與哲學，強調「這是鍛鍊士兵精神，不只是體能」。跟 C4 同屬近戰訓練但源自完全不同的體系（美軍 Combatives 源自現代陸軍格鬥計畫 MACP，以巴西柔術地面纏鬥為核心；C4 源自法軍 TIOR 並融合泰拳、Krav Maga、柔術，更強調站立近距離的武器整合），收錄目的是提供對照組，不是暗示兩者是同一套邏輯。累積 7,844 次觀看。看完後列出這支片提到的美軍格鬥訓練理念，跟 Major Gérald 那支片裡示範的持槍近戰動作邏輯，有哪些明顯不同的地方，而不是籠統說「都是格鬥訓練」。",
+          "title": "How to Master Army Combatives Training | GOARMY",
+          "channel": "GoArmy",
+          "url": "https://www.youtube.com/watch?v=9BqKZ9kDMG8",
+          "duration": "2:11"
+        }
+      ]
+    },
+    {
+      "id": "ch4-u2",
+      "name": "全副武裝高強度格鬥：外籍兵團突擊訓練中心紀實",
+      "type": "technique",
+      "assessment": "能講出這種「全副武裝、高強度疲勞狀態」訓練跟一般徒手格鬥練習的差別在哪（例如要穿滿載裝備的戰術背心、在體能透支的狀態下維持反應），並能舉出片中至少一個訓練科目段落的名稱（例如戰士精神、侵略性、反射動作三個科目段）。",
+      "lesson": {
+        "title": "C4 combat haute intensité",
+        "channel": "Légion étrangère",
+        "url": "https://www.youtube.com/watch?v=dBC6kHqdhto",
+        "duration": "4:43",
+        "why": "外籍兵團官方頻道 2021-09-23 上架，記錄第 1 外籍騎兵團（1er REC，Régiment Étranger de Cavalerie）位於馬賽近郊 Mont-Rose 的新設突擊訓練中心（centre d'aguerrissement commando）。片子有明確章節分段：開場總覽後，2:03 起是「戰士精神」（ESPRIT GUERRIER），2:57 起是「侵略性」（AGRESSIVITÉ），3:26 起到片尾 4:43 是「反射動作」（RÉFLEXES）。內容是全副武裝、高強度疲勞狀態下的實戰化訓練紀實，不是單一招式拆解，適合搭配 U1 的持槍近戰基本功一起看：一個是動作怎麼做，一個是動作要在什麼樣的身心狀態下做出來。累積 47,483 次觀看。"
+      },
+      "drills": [
+        {
+          "name": "跨體系對照：美軍現代陸軍格鬥計畫（非法軍體系）",
+          "en": "Cross-system comparison: the Modern Army Combatives Program (not French doctrine)",
+          "kind": "doctrine",
+          "target": "了解美軍近戰訓練有自己一套正式命名的計畫與教育體系，不是零散的技巧集合",
+          "dose": "非法軍體系，跨體系對照用。美國陸軍官方頻道 2017-02-01 上架，片子開宗明義說明「現代陸軍格鬥計畫」（Modern Army Combatives Program, MACP）的目的是讓士兵具備戰場求生所需的技能。收錄理由跟 U1 的 GoArmy 那支一樣：提供一個有正式名稱、正式教育體系的外國對照組，凸顯 C4 是法軍自己在 TIOR 基礎上發展出的體系，不是套用美軍那一套。累積 55,325 次觀看。看完後試著講出 MACP 這個計畫名稱全稱與成立目的，跟法軍 C4 一樣都是「因應戰場需求而系統化」的產物，但發展脈絡完全不同。",
+          "title": "Army Combatives Program",
+          "channel": "The U.S. Army",
+          "url": "https://www.youtube.com/watch?v=yTcmnHgFkVM",
+          "duration": "2:18"
+        }
+      ]
+    },
+    {
+      "id": "ch4-u3",
+      "name": "教官班全副武裝實戰演練：兩個團級單位的沉浸紀錄",
+      "type": "technique",
+      "assessment": "看完兩支不同團級單位（1er RCP 傘兵獵人團、27e BCA 山地獵兵營）的教官班訓練紀錄後，能講出兩者呈現的共通點（同一套 C4 教官認證流程在不同單位落地執行），並能講出這跟只看單一單位訓練片相比，多了什麼判斷依據（能排除「這只是某個單位自己的做法」的疑慮）。",
+      "lesson": {
+        "title": "Stage de moniteur C4 au 1er RCP",
+        "channel": "1er Régiment de Chasseurs Parachutistes",
+        "url": "https://www.youtube.com/watch?v=g8O_56o7rGM",
+        "duration": "4:50",
+        "why": "第 1 傘兵獵人團（1er RCP）官方頻道 2018-07-06 上架，官方說明文字寫的是「深入 1er RCP 內部 C4 教官（moniteur）養成班的完整沉浸紀錄」。片長 4 分 50 秒，呈現的是團級單位自己執行的 C4 教官認證訓練實況，不是總部制式宣傳片，可以看到裝備、場地跟前面官方定義片相比更真實粗糙的一面。累積 64,857 次觀看，顯示 C4 教官認證體系至少從 2018 年就已經在團級單位運作。"
+      },
+      "drills": [
+        {
+          "name": "另一個單位的同款教官班：27e 山地獵兵營版本",
+          "en": "The same instructor course at a different unit: 27th Mountain Infantry Battalion",
+          "kind": "training",
+          "target": "用另一個團級單位的同類訓練紀錄，交叉確認 C4 教官認證不是單一單位的個案",
+          "dose": "第 27 山地獵兵營（27e BCA）官方頻道發布，YouTube oEmbed 確認頻道帳號為 @27eBataillondeChasseursAlpins，是與 1er RCP 相同性質的團級單位官方頻道。內容同樣是 C4 教官班（moniteur）訓練紀錄，累積 9,258 次觀看。收錄這支的目的是跟主課的 1er RCP 版本並列，證明 C4 教官認證訓練不是單一團的個別做法，而是在不同兵科單位（傘兵 vs 山地兵）都在執行的全軍性制度。這支片自動化查驗曾一度回報無法解析，經人工用 YouTube 官方 oEmbed 介面覆核為公開、可正常嵌入，判定存活無誤。看完後對照上一支 1er RCP 的版本，列出兩支片子裡看得到的共通訓練元素，判斷這是不是同一套全軍統一的認證流程在不同單位執行。",
+          "title": "Stage moniteur C4 - 27e Bataillon de chasseurs alpins",
+          "channel": "27e Bataillon de Chasseurs Alpins",
+          "url": "https://www.youtube.com/watch?v=3lxgP2TeH5s",
+          "duration": "2:43"
+        },
+        {
+          "name": "跨體系對照：美軍部隊駐地格鬥訓練紀實（非法軍體系）",
+          "en": "Cross-system comparison: U.S. Army unit-level combatives training (not French doctrine)",
+          "kind": "doctrine",
+          "target": "比較同樣是「部隊駐地訓練紀實」性質的影片，法軍與美軍呈現方式與訓練哲學有何不同",
+          "dose": "非法軍體系，跨體系對照用。美國陸軍官方頻道 2019-01-04 上架，主角是駐科威特阿里疆營（Camp Arifjan）、隸屬第 984 憲兵連的 Rene 專業軍士，片中他分享自己 14 歲開始習武的背景，以及正在準備的現代陸軍格鬥計畫二級認證（MACP level two）。跟前兩支法軍團級教官班紀錄相比，同樣是部隊駐地訓練紀實，但敘事焦點是個人故事而非制度流程，可以看出兩國軍隊在同類主題上的呈現方式差異。累積 14,028 次觀看。看完後把這支片跟前兩支法軍團級教官班紀錄放在一起想：同樣是駐地訓練紀實，美軍這支聚焦在單一士兵的個人故事與柔術背景，法軍那兩支聚焦在教官認證流程本身，這個敘事角度的差異本身就值得注意。",
+          "title": "Modern Army Combatives Training at Camp Arifjan",
+          "channel": "The U.S. Army",
+          "url": "https://www.youtube.com/watch?v=4ksqcxJEyEw",
+          "duration": "2:12"
+        }
+      ]
+    }
+  ]
+}

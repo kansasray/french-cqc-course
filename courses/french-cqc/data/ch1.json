@@ -1,0 +1,84 @@
+{
+  "chapter": "CH1",
+  "title": "法軍近身格鬥體系總覽",
+  "units": [
+    {
+      "id": "ch1-u1",
+      "name": "從 CAC 到 TIOR：名稱與定位的轉變",
+      "type": "overview",
+      "assessment": "看完後你要能：指出法軍近身格鬥體系裡「CAC」與「TIOR」兩個名稱分別對應哪個世代的訓練制度；根據影片描述引用的「不只是一種格鬥運動」這句定調，說出法軍為何刻意把 TIOR 定位成軍事技能而非競技項目；查一次 fr.wikipedia 的 TIOR 條目，寫下條目提到的 TIOR 生效年份，以及條目說 TIOR 預計在哪一年被哪個系統取代——並比較這個說法跟下一個單元官方影片描述「由 C4 補強」的用詞，兩者是不是同一件事。",
+      "lesson": {
+        "title": "Le TIOR, plus qu'un sport de combat - Mars 2013",
+        "channel": "Armée de Terre",
+        "url": "https://www.youtube.com/watch?v=JxeIob_z1xY",
+        "duration": "1:55",
+        "why": "法國陸軍官方頻道 2013 年發布，標題直接定調「TIOR 不只是一種格鬥運動」。片長 1 分 55 秒，沒有官方章節標記，整支看完即可：內容是受訓官兵訪談與訓練畫面交叉剪輯，說明 TIOR 融合拳擊與馬伽術（krav maga）等既有格鬥運動的技法，但目的是制伏（neutraliser）對手而非得分。TIOR 全名 Techniques d'Interventions Opérationnelles Rapprochées（近身作戰介入技術），取代二戰式的 CAC（Combat au Corps à Corps，近身格鬥）成為現行制度，沿革背景可查 fr.wikipedia 的 TIOR 條目。這支只講 TIOR，不涉及 C4，C4 沿革留待 CH3 用影片講解，這裡先用文字帶過。"
+      },
+      "drills": [
+        {
+          "name": "TIOR 技術定義與適用範圍",
+          "en": "TIOR - Techniques d'Interventions Opérationnelles Rapprochées",
+          "kind": "technique",
+          "target": "TIOR 的正式定義、適用距離（0 到 15 公尺），以及依攻擊強度分級應對的原則",
+          "dose": "軍事體育學院官方頻道發布，是這批延伸片裡把 TIOR 定義寫得最精確的一支：影片描述明講 TIOR 是法軍在 0 到 15 公尺範圍內、綜合徒手與器械的作戰技術，用來「依對手發動攻擊的強度與暴力程度調整回應層級」，直接對應下一個單元的等比例原則。全片 1 分 07 秒，沒有分段，一次看完即可；看完要能說出 TIOR 適用的距離區間是幾公尺。",
+          "title": "TIOR - Techniques d'Interventions Opérationnelles Rapprochées",
+          "channel": "Académie militaire des sports de la Défense",
+          "url": "https://www.youtube.com/watch?v=79bgPIYTNSI",
+          "duration": "1:07"
+        }
+      ]
+    },
+    {
+      "id": "ch1-u2",
+      "name": "等比例原則：依威脅強度分級應對",
+      "type": "overview",
+      "assessment": "看完後你要能：用自己的話解釋「依對手的攻擊強度分級回應」這條等比例原則的意思，並舉出影片裡至少一段從低強度控制到高強度制伏的動作範例；說出 92e 步兵團影片描述裡提到 TIOR 最近被哪個系統補強，以及那個系統設計給哪些單位使用。",
+      "lesson": {
+        "title": "Démonstration TIOR à Fontainebleau",
+        "channel": "Académie militaire des sports de la Défense",
+        "url": "https://www.youtube.com/watch?v=gpzatT_mBHM",
+        "duration": "1:41",
+        "why": "2015 年在楓丹白露舉行的 TIOR 示範會，官方頻道發布，本身沒有留下文字描述，片長 1 分 41 秒。內容是連續示範多個從輕度控制（架開、壓制）到重度制伏（過肩、地面控制）的動作段落，適合用來看「同一套技術怎麼因應不同強度的攻擊往上加碼」，對照本單元的等比例原則。Légifrance 上另外查得到一份 2013 年公告的訓令（37519 號），但那份規範的是 C4（放寬打擊部位限制的那一套）的訓練內容，不是 TIOR 的等比例原則，這裡不拿它當法源；本單元等比例原則的依據，是上一個單元官方影片描述裡「依攻擊強度分級回應」的說法，加上這支示範片本身呈現的分階流程。"
+      },
+      "drills": [
+        {
+          "name": "部隊訓練實況：TIOR 與 C4 的補強關係",
+          "en": "TECHNIQUES D'INTERVENTIONS OPÉRATIONNELLES RAPPROCHÉES",
+          "kind": "training",
+          "target": "TIOR 在單位層級的實際訓練場景，以及 TIOR 與 C4 之間「補強」而非「取代」的關係",
+          "dose": "第 92 步兵團官方頻道 2021 年發布，影片描述直接寫明：「TIOR 最近由 C4 補強，C4 對特種部隊與步兵更具攻擊性與主動性」（Le TIOR a été récemment complété par le C4, plus agressif et offensif pour les forces spéciales et l'infanterie）——用詞是補強，不是取代，是這批延伸片裡對 TIOR 與 C4 關係講得最直接的一支。片中同時介紹 TIOR 教官班（stage monitorat TIOR），讓結訓學員回單位教其他人。C4 的技術示範另見 CH3，這裡只用文字帶過沿革。全片 3 分 51 秒；看完要能說出影片描述裡提到補強 TIOR 的系統名稱，以及它比 TIOR 更強調哪一種特性。",
+          "title": "TECHNIQUES D'INTERVENTIONS OPÉRATIONNELLES RAPPROCHÉES",
+          "channel": "92e régiment d'infanterie",
+          "url": "https://www.youtube.com/watch?v=ceBF7nwy5xM",
+          "duration": "3:51"
+        }
+      ]
+    },
+    {
+      "id": "ch1-u3",
+      "name": "使用武力的法律框架：從國內訓令到海外任務",
+      "type": "overview",
+      "assessment": "看完後你要能：說出 Légifrance 上那份 2013 年訓令（37519 號）規範的其實是哪一套系統的訓練內容，並解釋為什麼不能拿它當 TIOR 等比例原則的法源；解釋歐盟訓練團（EUTM）在中非教授 TIOR 時，為何需要同時符合出兵國與任務授權國的法律框架；比較 CNSD 聯合教官班影片裡「三軍加憲兵一起受訓」的安排，跟前兩個單元裡單一部隊的訓練場景有什麼不同。",
+      "lesson": {
+        "title": "Techniques d'interventions opérationnelles rapprochées",
+        "channel": "EUTM RCA",
+        "url": "https://www.youtube.com/watch?v=SIxruZVfNBA",
+        "duration": "1:36",
+        "why": "歐盟駐中非訓練團（EUTM RCA）官方頻道 2019 年發布，片長 1 分 36 秒。內容是法軍教官對剛完成 FETTA（諸兵科基礎訓練）的中非新兵講解 TIOR 是什麼、用途何在。這支特別之處在於視角切到「法軍把 TIOR 教給友邦部隊」的國際訓練任務場景。這類任務本身建立在歐盟與地主國雙重法律授權之上，是使用武力法律框架延伸到國際場域的具體案例，跟本單元「法律框架」的主題直接對應。法語原聲沒有字幕，但畫面以隊形演練與教官口頭講解為主，不需要精通法語也看得懂動作結構。"
+      },
+      "drills": [
+        {
+          "name": "三軍聯合 TIOR 教官培訓班",
+          "en": "CNSD: le stage instructeur TIOR !",
+          "kind": "briefing",
+          "target": "TIOR 教官資格怎麼認證、認證後的教學責任鏈，以及 TIOR 訓練模組跟哨兵任務（Sentinelle）的關係",
+          "dose": "軍事體育學院官方頻道 2018 年發布，片長 1 分 44 秒。影片描述寫明這是陸海空三軍加憲兵聯合舉辦的 TIOR 教官班，結訓後的持證教官（moniteurs TIOR）會負責單位裡的基礎技術訓練模組（FTE），而這個模組是執行國內哨兵任務（mission Sentinelle）的前置資格。TIOR 教官認證是一條有明確規範銜接的資格鏈，不是隨意授課，跟主課「任務被規範」互為對照。看完要能說出影片描述裡提到，結訓的 TIOR 教官接下來要負責訓練哪一種角色。",
+          "title": "CNSD: le stage instructeur TIOR !",
+          "channel": "Académie militaire des sports de la Défense",
+          "url": "https://www.youtube.com/watch?v=PjMNXuM3c2o",
+          "duration": "1:44"
+        }
+      ]
+    }
+  ]
+}

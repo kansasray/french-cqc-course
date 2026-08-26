@@ -1,0 +1,279 @@
+{
+  "$schema": "../../src/build/course.schema.json",
+  "frameworkVersion": "2.0.0",
+  "site": {
+    "project": "french-cqc-course",
+    "name": "法軍近身戰鬥與城鎮作戰課",
+    "url": "https://french-cqc-course.pages.dev",
+    "locale": "zh-Hant",
+    "ogLocale": "zh_TW",
+    "brandIcon": "shield",
+    "title": "法軍近身戰鬥與城鎮作戰課",
+    "description": "策展自 YouTube 公開影片的法國陸軍近身戰鬥知識科普課，涵蓋 TIOR 防衛與控制技術、轉向高強度戰鬥的 C4、法軍城鎮作戰訓練中心 CENZUB，以及 CQB 基礎入門，繁體中文導讀搭配法語與英語教學影片。",
+    "keywords": [
+      "TIOR",
+      "C4",
+      "CAC",
+      "法國陸軍",
+      "近身格鬥",
+      "CQB",
+      "MOUT",
+      "城鎮作戰",
+      "CENZUB",
+      "binôme"
+    ],
+    "educationalLevel": "軍事知識科普入門",
+    "audience": "對法軍近身戰鬥體系與城鎮作戰戰術有興趣的軍事知識愛好者，非受訓學員",
+    "about": [
+      "法國陸軍近身戰鬥",
+      "TIOR",
+      "C4 近身格鬥",
+      "城鎮作戰",
+      "CQB"
+    ],
+    "learningResourceType": [
+      "策展影片課程",
+      "軍事知識科普"
+    ]
+  },
+  "hero": {
+    "eyebrow": "策展自 YouTube 公開教學",
+    "heading": "法軍近身戰鬥與城鎮作戰課",
+    "lede": "{lessonUnits} 個單元、{videos} 支影片，從法軍近身格鬥體系的沿革一路講到城鎮作戰與 CQB 基礎。這是軍事知識的科普整理，不是自學教材，實作務必透過合格教練與合法場域。"
+  },
+  "ui": {
+    "stats": [
+      { "icon": "layers", "field": "lesson_units", "label": "個單元" },
+      { "icon": "clock", "field": "duration", "label": "課程時長" },
+      { "icon": "video", "field": "drill_units", "label": "支延伸影片" },
+      { "icon": "shield", "field": "problem_units", "label": "個準則主題" }
+    ],
+    "tabs": {
+      "landing": "首頁",
+      "course": "課程",
+      "stance": "立場",
+      "player": "上課"
+    },
+    "unitTypes": {
+      "overview": "準則與沿革",
+      "technique": "技術操作",
+      "tactics": "戰術協同",
+      "training": "訓練紀實"
+    },
+    "problemType": "overview",
+    "unitNoun": "個單元",
+    "lessonNoun": "堂主課",
+    "drillNoun": "支延伸影片",
+    "drillNounShort": "支",
+    "kindFilterLabel": "影片類型篩選",
+    "missingTitle": "尚未找到合格影片",
+    "missingHint": "這個主題在 YouTube 上找不到品質足夠的公開影片。備註寫了查過哪些關鍵字、為什麼不採用。",
+    "watchLabel": "觀看影片",
+    "lessonLabel": "主課",
+    "assessmentLabel": "自我檢核",
+    "unitEvidenceLabel": "實證強度",
+    "evidenceRows": [
+      { "field": "summary", "label": "判定依據" },
+      { "field": "caveats", "label": "已知限制／但書" }
+    ],
+    "facetLabel": "分面篩選",
+    "searchPlaceholder": "搜尋單元",
+    "playlistSearch": "搜尋播放清單",
+    "progressLabel": "學習進度",
+    "doneLabel": "標記完成",
+    "prevLabel": "上一支",
+    "nextLabel": "下一支",
+    "moreLabel": "補充說明",
+    "openExternal": "在 YouTube 開啟",
+    "emptyTitle": "沒有符合的內容",
+    "emptyHint": "換個關鍵字，或把篩選條件清掉。",
+    "filterAllLabel": "全部",
+    "discussLabel": "討論",
+    "discussNote": "留言會同步到這門課 GitHub repo 的 Discussions，需要 GitHub 帳號才能發言。每支影片各有一串。"
+  },
+  "kinds": [
+    { "id": "technique", "label": "技術示範", "tone": "accent" },
+    { "id": "training", "label": "訓練實錄", "tone": "success" },
+    { "id": "briefing", "label": "教官說明", "tone": "neutral" },
+    { "id": "footage", "label": "媒體紀實", "tone": "attention" },
+    { "id": "doctrine", "label": "對照參考", "tone": "done" }
+  ],
+  "nav": [
+    { "title": "PART I　近身格鬥體系：CAC→TIOR→C4", "chapters": ["CH1", "CH2", "CH3", "CH4"] },
+    { "title": "PART II　城鎮作戰基礎", "chapters": ["CH5", "CH6", "CH7"] },
+    { "title": "PART III　CQB 進階：單兵與團隊", "chapters": ["CH8", "CH9"] }
+  ],
+  "chapters": [
+    {
+      "code": "CH1",
+      "title": "法軍近身格鬥體系總覽",
+      "icon": "shield",
+      "source": "ch1",
+      "units": 3,
+      "drills": 3
+    },
+    {
+      "code": "CH2",
+      "title": "TIOR：防衛與控制技術",
+      "icon": "shield-check",
+      "source": "ch2",
+      "units": 3,
+      "drills": 4
+    },
+    {
+      "code": "CH3",
+      "title": "C4 概論：轉向高強度",
+      "icon": "flame",
+      "source": "ch3",
+      "units": 3,
+      "drills": 3
+    },
+    {
+      "code": "CH4",
+      "title": "C4 實戰：全副武裝格鬥與持槍近戰",
+      "icon": "swords",
+      "source": "ch4",
+      "units": 3,
+      "drills": 4
+    },
+    {
+      "code": "CH5",
+      "title": "小部隊戰術基礎",
+      "icon": "users",
+      "source": "ch5",
+      "units": 3,
+      "drills": 5
+    },
+    {
+      "code": "CH6",
+      "title": "法軍城鎮作戰與 CENZUB",
+      "icon": "building-2",
+      "source": "ch6",
+      "units": 3,
+      "drills": 5
+    },
+    {
+      "code": "CH7",
+      "title": "MOUT 城鎮作戰原則",
+      "icon": "building",
+      "source": "ch7",
+      "units": 3,
+      "drills": 4
+    },
+    {
+      "code": "CH8",
+      "title": "CQB 基礎",
+      "icon": "door-open",
+      "source": "ch8",
+      "units": 3,
+      "drills": 5
+    },
+    {
+      "code": "CH9",
+      "title": "CQB 團隊協同與綜合",
+      "icon": "radio",
+      "source": "ch9",
+      "units": 3,
+      "drills": 4
+    }
+  ],
+  "audit": {
+    "duration": {
+      "lesson": { "min": "1:00", "max": "45:00" },
+      "drill": { "min": "1:00", "max": "45:00" }
+    },
+    "driftSeconds": 45,
+    "minViews": 150,
+    "metaCoverage": 1,
+    "drillsPerUnit": { "min": 1, "max": 4 },
+    "maxSharedVideos": 5,
+    "requireAssessment": ["overview", "technique", "tactics"],
+    "minAssessmentChars": 80,
+    "allowMissingUrls": 3,
+    "maxChannelShare": 0.35,
+    "copyStyle": { "maxDashRatio": 0.05 }
+  },
+  "evidenceAlias": {
+    "ch1-u2": "concept-1",
+    "ch2-u1": "concept-2",
+    "ch3-u1": "concept-3",
+    "ch7-u3": "concept-4"
+  },
+  "grades": [
+    { "id": "official", "label": "官方來源", "tone": "success" },
+    { "id": "instructor", "label": "教官教學", "tone": "accent" },
+    { "id": "media", "label": "媒體報導", "tone": "attention" },
+    { "id": "general", "label": "通識補充", "tone": "neutral" },
+    { "id": "limitation", "label": "已知限制", "tone": "danger" },
+    { "id": "contested", "label": "無單一正解", "tone": "attention" }
+  ],
+  "stance": {
+    "title": "這門課的立場",
+    "intro": "這門課是法軍近身戰鬥體系與城鎮作戰的**知識科普整理**，不是武術自學教材，更不能取代合格教練的指導。近身戰鬥牽涉到等比例原則與使用武力的法律框架，實際操作務必在合格教練指導與合法場域下進行。策展時刻意排除真實暴力片段與電玩改編內容，只收官方訓練、教學與媒體報導性質的影片。",
+    "outroTitle": "這些立場是怎麼定的",
+    "outro": "判定依據是官方頻道影片描述與畫面內容的實際核對、terre.defense.gouv.fr 等官方文件，以及本課策展時查得到的公開資料，不是學術文獻。查證細節寫在各單元下方的實證面板與延伸影片說明裡。",
+    "verdicts": {
+      "concept-1": "是。等比例原則的依據是官方影片描述與示範內容，不是課程自己詮釋出來的重點。",
+      "concept-2": "不能。這門課是知識科普，不是自學教材。",
+      "concept-3": "官方來源確認 C4 是在 TIOR 基礎上發展、用來補強的後續系統；「TIOR 將於 2026 年全面被 C4 取代」這個更明確的說法只在維基百科查得到，沒有對應的官方公告。",
+      "concept-4": "沒有標準答案，兩派各有現役與退役教官支持。"
+    }
+  },
+  "landing": {
+    "howTitle": "這門課怎麼用",
+    "stanceTitle": "這門課的立場",
+    "stanceLede": "軍事知識科普，不是自學教材——等比例原則與法律框架是這門課反覆強調的重點。",
+    "chaptersTitle": "章節",
+    "steps": [
+      {
+        "icon": "shield",
+        "title": "先看懂體系的沿革",
+        "body": "PART I 講清楚法軍近身格鬥體系從 CAC 到 TIOR、再到現行的 C4 是怎麼演變的，包含等比例原則與使用武力的法律框架，以及 C4 如何轉向高強度戰鬥。"
+      },
+      {
+        "icon": "building-2",
+        "title": "把場景搬進城鎮",
+        "body": "PART II 從小部隊戰術基礎（binôme／trinôme／groupe）出發，進到法軍城鎮作戰訓練中心 CENZUB 的實況，再回頭整理 MOUT 城鎮作戰的一般原則。MOUT 這部分的教學來源以美軍與北約媒體紀實為主，不是法軍體系，原則可跨體系參考。"
+      },
+      {
+        "icon": "radio",
+        "title": "CQB 從單兵到團隊",
+        "body": "PART III 是 CQB 的基礎：進入原則與單兵動線，最後整合成團隊協同，含中文補充說明。這部分教學來源是美軍與國際商業教官頻道、以及一支國軍新聞報導，非法軍體系，原則可跨體系參考。"
+      }
+    ],
+    "ctaTitle": "從第一章開始",
+    "ctaLede": "{videos} 支影片、{lessonUnits} 個單元，看點都標好了。"
+  },
+  "footer": {
+    "disclaimer": "**本課程是軍事知識的教育科普整理，不是武術自學教材，不能取代合格教練的指導。**近身戰鬥與城鎮作戰涉及使用武力的等比例原則與法律框架，實際操作務必透過合格教練與合法場域進行。影片版權屬於各原始 YouTube 頻道，本站只做策展與導讀，不重製也不轉載，也不收錄真實暴力片段或電玩改編內容。",
+    "credits": "教學影片策展自 YouTube 公開內容，版權屬各原始頻道所有，包含法國陸軍官方頻道、ECPAD（國防部影像製作機構）、JDEF 等媒體報導與民間教學創作者。"
+  },
+  "discussions": {
+    "setupNote": "giscus App 尚未安裝到這個 repo，repoId／categoryId 待安裝後用 gh api 取得再回填。",
+    "provider": "giscus",
+    "repo": "kansasray/french-cqc-course",
+    "category": "Q&A",
+    "mapping": "specific",
+    "termPrefix": "french-cqc",
+    "lang": "zh-TW",
+    "reactions": true,
+    "inputPosition": "top"
+  },
+  "counter": {
+    "label": "次瀏覽",
+    "title": "累計頁面瀏覽次數，不是不重複訪客；已排除常見爬蟲。"
+  },
+  "llms": {
+    "summary": "[[course]] 是策展自 YouTube 公開影片的軍事知識科普課，分成近身格鬥體系、城鎮作戰基礎、CQB 進階三部，共 [[durationHours]] 小時 [[durationMinutes]] 分。這是軍事知識的科普整理，不是自學教材。",
+    "stanceTitle": "立場",
+    "stanceIntro": "這門課的立場聲明，強調等比例原則、法律框架與教育科普性質。",
+    "stanceItem": "**[[name]]**：[[summaryShort]]…",
+    "stanceConclusion": "判定依據是官方文件與影片內容的實際核對，不是學術文獻。",
+    "chaptersTitle": "章節",
+    "chapterItem": "**[[code]] [[title]]**（[[unitCount]] 個單元）：[[units]]",
+    "unitSeparator": "、",
+    "disclaimerTitle": "使用說明",
+    "disclaimer": "本課程為軍事知識教育科普整理，不是武術自學教材，不能取代合格教練的指導。近身戰鬥與城鎮作戰涉及使用武力的法律框架，實際操作務必透過合格教練與合法場域進行。影片版權屬各原始 YouTube 頻道。",
+    "footer": "完整課程：[[url]]"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "chapter": "CH8",
+  "title": "CQB 基礎",
+  "units": [
+    {
+      "id": "ch8-u1",
+      "name": "CQB 核心原則：切餅、進入與武器操作銜接",
+      "type": "technique",
+      "tight": [
+        "進門前沒做 stop-look-listen-smell 就直接衝進去",
+        "切餅時腳步跟視線不同步，露出身體卻還沒看清角落"
+      ],
+      "weak": [
+        "進入前的三步驟確認流程",
+        "腳步引導視線、逐步收窄切割角度的節奏"
+      ],
+      "assessment": "看完後自己在一扇門前走一次：先講出 stop-look-listen-smell 四個確認動作分別在做什麼、再示範切餅時腳步怎麼帶動身體逐步收窄角度、最後說出進門後武器應該先指向哪個方向。三步驟都做對才算通過，中間卡住就回頭重看對應的時間戳。",
+      "summary": "本單元主課與兩支延伸片皆為民間 CQB 教學或活動實錄頻道製作，非法軍體系，原則可跨體系參考。",
+      "lesson": {
+        "title": "CQB Fundamentals",
+        "channel": "Hollow Point Group",
+        "url": "https://www.youtube.com/watch?v=zSMIw4Bxhjo",
+        "duration": "9:12",
+        "why": "頻道 Hollow Point Group 上傳，9 分 12 秒，8713 次觀看。片頭列出完整章節時間戳：01:09 切餅初始化（Pie Initiation）、01:30 stop-look-listen-smell 四步驟確認、05:32 進入與武器操作銜接、07:01 進房後動作。頻道說明裡講明這是給新手看的基礎概念，不是完整戰術手冊。這是非官方的民間創作者頻道（頻道自介「Dutch roots, based in Italy」），不是任何國家軍方或執法機構帳號。全片英語講解搭配真人慢動作示範，鏡頭固定在腳步與槍口方向上，適合逐格對照。"
+      },
+      "drills": [
+        {
+          "name": "單人清房的幾何角度",
+          "en": "One-man room clearing geometry",
+          "kind": "technique",
+          "target": "進門時的幾何角度判斷，銜接切餅與單兵清房的邏輯",
+          "dose": "UF PRO 頻道，26 分 42 秒，241 萬次觀看。片中的 Immediate Threat CQB（ITCQB）系統由 Eli Feildboy（Project Gecko 創辦人）開發，影片先講單兵清房技巧，再說明這套技巧怎麼銜接到後面的團隊戰術。UF PRO 是戰術服裝品牌自營頻道，說明欄直接附自家服裝購買連結，屬於品牌業配內容，跟教學內容本身無關。看完後說出片中對「進門角度」的判斷原則跟前面主課的切餅動作有什麼共通點。",
+          "title": "Pro's guide to CQB | One man room clearing",
+          "channel": "UF PRO",
+          "url": "https://www.youtube.com/watch?v=QSzTqh8ZsEE",
+          "duration": "26:42"
+        },
+        {
+          "name": "MILSIM 活動的團隊清房實錄",
+          "en": "MILSIM event team room clearing footage",
+          "kind": "footage",
+          "target": "看真實 MILSIM 活動中，團隊實際執行清房、防守與突襲建築物的樣子，對照教學片的理想流程",
+          "dose": "Live It Tactical 頻道，4 分 45 秒，4590 次觀看，拍攝於 2025 年 4 月阿拉巴馬州 Fort McClellan 的 Blacksite MILSIM 活動現場，內容是參賽隊伍（COST 聯隊）實際演練協同清房、防守陣地與突襲建築。這是 airsoft／MILSIM 活動實錄，不是正式教範，看完後指出畫面裡哪個地方跟主課教的切餅角度不一樣。",
+          "title": "Fundamental CQB Training Exercise | Room Clearing",
+          "channel": "Live It Tactical",
+          "url": "https://www.youtube.com/watch?v=QVR0IZZBdvM",
+          "duration": "4:45"
+        }
+      ]
+    },
+    {
+      "id": "ch8-u2",
+      "name": "破門與清房的基礎流程",
+      "type": "technique",
+      "tight": [
+        "破門後停頓太久才開始移動，把主動權讓給房間裡的人",
+        "清房時只顧著往前衝，沒有分配好誰看哪個角落"
+      ],
+      "weak": [
+        "進門後的責任區劃分",
+        "清空一個房間後怎麼確認、怎麼銜接下一個房間"
+      ],
+      "assessment": "看完兩支延伸片與主課後，自己畫一張簡單的房間平面圖，標出兩人小組進門後誰負責看左邊、誰負責看右邊、清空的順序怎麼走。畫完後對照 Active Crisis Consulting 影片裡示範的責任區分工，檢查有沒有出現兩人同時看同一個方向的錯誤。",
+      "summary": "本單元主課由槍枝零售商頻道製作，兩支延伸片來自商業戰術頻道，非法軍體系。",
+      "lesson": {
+        "title": "Active Crisis Consulting Teaches Us CQB Room Clearing Basics",
+        "channel": "ClassicFirearms",
+        "url": "https://www.youtube.com/watch?v=b595trWN2B4",
+        "duration": "32:38",
+        "why": "槍枝零售商 ClassicFirearms 頻道製作，32 分 38 秒，14 萬次觀看，由專業訓練機構 Active Crisis Consulting 的教官帶隊示範。內容涵蓋清房責任區怎麼分配、進門後第一時間該看哪裡、清空一個房間後怎麼確認安全再往下一個房間走。頻道說明欄提到片中裝備因 YouTube 政策無法直接放連結、要到官網查，這是零售商常見的業配模式，跟教學內容本身無關。全片英語講解搭配真人示範，節奏偏慢，適合逐步跟著拆解。"
+      },
+      "drills": [
+        {
+          "name": "清房基礎的入門提醒",
+          "en": "Urban Combat Survival: room clearing basics primer",
+          "kind": "technique",
+          "target": "破門清房看似簡單、實則複雜的心理準備，以及後續訓練該往哪個方向補強",
+          "dose": "Garand Thumb 頻道，30 分 46 秒，275 萬次觀看，是「Urban Survival」系列第二集。內容開宗明義說這支片不會讓你變成清房專家，只是給後續訓練打底的入門引子。原片實際有 9 段章節標記（00:00 清房基礎、02:11 起是贊助商 Orion Training Group 的置入介紹、之後依序是評估門口、兩人小組、腳步、三人小組、武器操作、角落開口房間、夜間行動），2:11 那段是業配置入，不是教學內容的延續。片頭原話只講清房「看似簡單、實則複雜」，沒有具體點出哪三個地方，看完後自己歸納至少兩個你觀察到的複雜點即可。頻道說明欄放了 Patreon 訂閱與 Onward Research、SDI School、Xidax 電腦等多個贊助連結，屬於商業置入內容；片中置入的 Orion Training Group，正是 CH9 三支延伸片的來源頻道。",
+          "title": "Urban Combat Survival CQB and Room Clearing. Urban Survival Part 2",
+          "channel": "Garand Thumb",
+          "url": "https://www.youtube.com/watch?v=Ca9IolhUjgA",
+          "duration": "30:46"
+        },
+        {
+          "name": "居家防衛情境下的清房基礎",
+          "en": "Home-defense CQB and room clearing basics with professional guests",
+          "kind": "technique",
+          "target": "把清房基礎技巧套進居家防衛情境，以及用 airsoft 低成本練習的具體做法",
+          "dose": "GunThots 頻道，37 分 18 秒，19612 次觀看，邀請兩位專業教官 BottomlineBrian 與 Matt Tran 客座示範。內容從居家防衛的角度講清房基礎，並示範怎麼用 airsoft 裝備跟朋友低成本練習基本場景，片中的 airsoft 槍械由贊助商 Evike 提供。頻道說明欄附自家網站與 Patreon 訂閱連結，是商業性質頻道，不是官方或學術機構。看完後說出片中示範的居家清房跟主課的責任區分工有哪裡不一樣。",
+          "title": "CQB and Room Clearing Basics with Pros feat. BottomlineBrian and Matt Tran",
+          "channel": "GunThots",
+          "url": "https://www.youtube.com/watch?v=qz4Vl96Rb7g",
+          "duration": "37:18"
+        }
+      ]
+    },
+    {
+      "id": "ch8-u3",
+      "name": "動態清房 vs 慎入清房：兩種清房哲學的取捨",
+      "type": "technique",
+      "tight": [
+        "不管房型跟威脅等級，永遠用同一種清房速度",
+        "把動態清房當成唯一正確答案，忽略它對人力與訓練量的要求"
+      ],
+      "weak": [
+        "判斷什麼情境該用動態、什麼情境該用慎入",
+        "從第三方講評裡找出自己動作的落差"
+      ],
+      "assessment": "看完主課後，自己說出動態清房（dynamic）跟慎入清房（deliberate）這兩種流派各自的假設前提是什麼、各自在什麼條件下風險比較低。再看一次英軍退役教官講評 airsoft 學員清房的那支片，指出片中學員的表現比較接近哪一種流派，以及教官指出的關鍵失誤是什麼。",
+      "summary": "本單元主課與延伸片皆為商業戰術頻道製作，講者具軍警背景，非法軍體系。",
+      "lesson": {
+        "title": "Dynamic Room Clearing CQB Will Get You Killed",
+        "channel": "HRT Tactical Gear",
+        "url": "https://www.youtube.com/watch?v=n3E0_lWndz8",
+        "duration": "7:00",
+        "why": "HRT Tactical Gear 頻道，7 分鐘，27094 次觀看。主講人 Nick 有 6 年軍旅經歷，軍旅期間曾擔任作戰導師與聯絡團隊成員；退伍後在 SWAT 小組歷任多個職務，包括 SWAT 指揮官，另擔任執法機關戰術教官。頻道說明欄附 hrttacticalgear.com 與 jawlesshogtactical.com 兩個裝備公司連結，是商業戰術裝備品牌經營的頻道，不是官方或學術機構。內容直接挑戰「動態清房永遠比較好」這個常見假設，討論在什麼條件下動態清房反而會提高風險、慎入清房才是更合理的選擇。標題的「會害死你」是這支片子的立場陳述，片中確實給出具體的條件判斷，不是純粹的標題殺人。全片英語口述搭配少量示意畫面，以討論為主、示範為輔。"
+      },
+      "drills": [
+        {
+          "name": "英軍退役教官講評 airsoft 學員清房",
+          "en": "British Army veteran reviews airsoft students' room clearing",
+          "kind": "briefing",
+          "target": "從第三方教官視角拆解學員清房時的決策、動線、溝通跟常見失誤，對照前面兩支主課的原則",
+          "dose": "Hades Airsoft 頻道，20 分 50 秒，1424 次觀看。主講人是英軍退役軍人，針對自己學員在 airsoft CQB 訓練中的清房表現逐段講評，分析進門、轉角、角度判斷跟團隊溝通上的問題。這是 airsoft 教學場景的講評，不是正規軍事教範，但講評角度扣著真實 CQB 原則。看完後列出教官指出的兩個具體失誤，並說出正確做法。",
+          "title": "I Trained These Airsoft Players for CQB… Did It Work? British Army Veteran Reacts!",
+          "channel": "Hades Airsoft",
+          "url": "https://www.youtube.com/watch?v=yLY5Qi8qh-s",
+          "duration": "20:50"
+        }
+      ]
+    }
+  ]
+}

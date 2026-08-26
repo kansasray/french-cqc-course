@@ -1,0 +1,119 @@
+{
+  "conditions": [
+    {
+      "unit": "ch1-u1",
+      "evidence_grade": "official",
+      "summary": "主課與延伸片皆為法國陸軍或軍事體育學院官方頻道發布，內容是官方對 TIOR 定義與適用範圍的直接說明。"
+    },
+    {
+      "unit": "ch1-u3",
+      "evidence_grade": "official",
+      "summary": "主課為歐盟訓練團官方頻道，延伸片為軍事體育學院官方頻道，兩支都是官方單位對 TIOR 訓練與教官資格的直接說明。"
+    },
+    {
+      "unit": "ch2-u2",
+      "evidence_grade": "official",
+      "summary": "主課是外籍兵團官方頻道發布的教官受訓紀錄，官方來源直接示範動作與訓練情境；延伸的媒體專訪屬於不同等級，只作人物側寫補充。"
+    },
+    {
+      "unit": "ch2-u3",
+      "evidence_grade": "media",
+      "summary": "主課是 TF1 主流媒體的新聞報導，不是官方或教官來源，用來提供近身戰鬥訓練現況的媒體視角。"
+    },
+    {
+      "unit": "ch3-u2",
+      "evidence_grade": "media",
+      "summary": "主課是法國公共電視政論節目的專題報導，記者跟拍突擊隊訓練過程，屬於媒體報導而非官方公告。"
+    },
+    {
+      "unit": "ch3-u3",
+      "evidence_grade": "official",
+      "summary": "主課是法國陸軍官方頻道發布的士官普及訓練紀錄，直接呈現制度化訓練的官方畫面。"
+    },
+    {
+      "unit": "ch4-u1",
+      "evidence_grade": "instructor",
+      "summary": "主課由外籍兵團官方頻道發布，內容是教官 Major Gérald 親自示範，屬於教官教學而非制度性公告。"
+    },
+    {
+      "unit": "ch4-u2",
+      "evidence_grade": "instructor",
+      "summary": "主課是外籍兵團官方頻道的訓練紀實，聚焦特定訓練中心的教官帶訓過程，屬於教官教學等級。"
+    },
+    {
+      "unit": "ch4-u3",
+      "evidence_grade": "instructor",
+      "summary": "主課是團級單位官方頻道發布的教官班訓練紀錄，屬於單位層級的教官教學，不是全軍性正式公告。"
+    },
+    {
+      "unit": "ch5-u1",
+      "evidence_grade": "instructor",
+      "summary": "主課與延伸片皆為民間戰術訓練頻道（Khimaira、UF PRO）製作，內容是專業教官講解，不是官方或政府來源。"
+    },
+    {
+      "unit": "ch5-u2",
+      "evidence_grade": "instructor",
+      "summary": "主課是美軍 ROTC 學員複誦官方課綱錄製的教學內容，延伸片是法國陸軍官方第一人稱短片，兩者合看屬於教官／官方混合等級。"
+    },
+    {
+      "unit": "ch5-u3",
+      "evidence_grade": "instructor",
+      "summary": "主課是民間戰術訓練公司 Max Velocity Tactical 的教學示範，屬於專業教官教學而非官方或政府來源。"
+    },
+    {
+      "unit": "ch6-u1",
+      "evidence_grade": "official",
+      "summary": "主課與延伸片皆為法國地方政府或陸軍官方頻道發布，內容是 CENZUB 訓練中心的官方介紹與高層視察紀錄。"
+    },
+    {
+      "unit": "ch6-u2",
+      "evidence_grade": "official",
+      "summary": "主課與延伸片皆為法國國防部官方節目《Journal de la Défense》製作，屬於國防部官方製作的報導型節目。"
+    },
+    {
+      "unit": "ch6-u3",
+      "evidence_grade": "official",
+      "summary": "主課是法國陸軍官方頻道發布的部隊演訓紀實，延伸片是地方媒體從另一視角拍攝同一支部隊的訓練畫面。"
+    },
+    {
+      "unit": "ch7-u1",
+      "evidence_grade": "media",
+      "summary": "主課與延伸片皆為軍事媒體頻道（AiirSource Military、Stars and Stripes、MiliSource）拍攝的美軍與北約訓練紀實，不是官方頻道直接發布，也不是法軍內容。"
+    },
+    {
+      "unit": "ch7-u2",
+      "evidence_grade": "official",
+      "summary": "主課是美國陸軍官方招募頻道 GoArmy 發布，附官方章節標記；延伸片是媒體製作單位發布的部隊突入演練紀實。"
+    },
+    {
+      "unit": "ch8-u1",
+      "evidence_grade": "instructor",
+      "summary": "主課與兩支延伸片皆為民間 CQB 教學或活動實錄頻道（Hollow Point Group、UF PRO、Live It Tactical）製作，不是官方或政府來源。"
+    },
+    {
+      "unit": "ch8-u2",
+      "evidence_grade": "instructor",
+      "summary": "主課由槍枝零售商頻道製作、專業訓練機構教官帶隊示範；兩支延伸片分別來自商業戰術頻道 Garand Thumb 與 GunThots，皆屬教官教學等級。"
+    },
+    {
+      "unit": "ch8-u3",
+      "evidence_grade": "instructor",
+      "summary": "主課與延伸片皆為商業戰術頻道製作（HRT Tactical Gear、Hades Airsoft），由具軍警背景的講者示範或講評，屬於教官教學而非官方來源。"
+    },
+    {
+      "unit": "ch9-u1",
+      "evidence_grade": "instructor",
+      "summary": "主課是商業訓練頻道 UF PRO 與退役綠扁帽合作製作；延伸片一支是同性質商業頻道 Orion Training Group，另一支是台灣新聞媒體報導，三者都不是法軍或官方來源。"
+    },
+    {
+      "unit": "ch9-u2",
+      "evidence_grade": "instructor",
+      "summary": "主課與延伸片皆為商業訓練頻道 Orion Training Group 製作，由該團隊教官講解，不是官方或政府來源。"
+    },
+    {
+      "unit": "ch9-u3",
+      "evidence_grade": "general",
+      "summary": "主課是民間教學資源網站的入門教材，延伸片是中文軍事科普節目，兩者都是通識性質的補充內容，不是官方或教官第一手來源。"
+    }
+  ]
+}

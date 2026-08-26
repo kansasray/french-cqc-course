@@ -1,0 +1,98 @@
+{
+  "chapter": "CH7",
+  "title": "MOUT 城鎮作戰原則",
+  "units": [
+    {
+      "id": "ch7-u1",
+      "name": "城鎮地形的特性：視野被切碎、距離被壓縮",
+      "type": "overview",
+      "assessment": "看一段城鎮戰鬥的空拍或平面圖，能指出至少三種會把視野切成小塊的結構（轉角牆面、窗口、地下通道口），並說出每種結構通常把交戰距離壓縮到多少公尺之內；能解釋為何城鎮地形會讓開闊地慣用的觀察距離與掩護判斷失靈，以及為什麼同一支部隊在城鎮裡的推進速度通常只有野戰的幾分之一。",
+      "summary": "本單元主課與延伸片皆為軍事媒體頻道拍攝的美軍／北約 MOUT 訓練紀實，非法軍體系，用來建立城鎮地形的通用概念。",
+      "lesson": {
+        "title": "Urban Warfare Training: Military Operations on Urbanized Terrain (MOUT)",
+        "channel": "AiirSource Military",
+        "url": "https://www.youtube.com/watch?v=ZqhI_gr7BgU",
+        "duration": "3:27",
+        "why": "2016 年北約『Anakonda 16』演習期間，美、波蘭、加拿大、英國四國士兵在波蘭 Wędrzyn 的同一座 MOUT 訓練城鎮裡演練城鎮作戰（來源：AiirSource Military 影片說明）。選這支當主課是因為它是多國同場操演，能具體對應「城鎮地形對哪一國部隊都一樣不留餘地」——影片本身是紀實畫面，不含口白教學，城鎮地形特性的原則由本單元文字說明，影片只作示範畫面用。"
+      },
+      "drills": [
+        {
+          "name": "MOUT 訓練村內部視角",
+          "en": "Inside the MOUT Town",
+          "kind": "training",
+          "target": "從內部視角觀察 MOUT 訓練村的街道寬度、建物間距與視野死角配置",
+          "dose": "陸戰隊 India Company（3rd Battalion, 2nd Marine Regiment）在亞太地區為期六個月的輪替部署（Unit Deployment Program）期間，於日本 Camp Fuji 進行城鎮戰訓練，這是系列報導的第三集，鏡頭進到 MOUT 訓練村內部（來源：Stars and Stripes 影片說明）。選這支是因為它從村內視角拍攝，能看到街道與建物之間的實際空間比例，補足第一支多國演習外部視角看不到的細節。看完後試著畫一張簡化平面圖，標出你看到的至少三個視野死角。",
+          "title": "Urban Warfare Training, Part 3 -- Inside the MOUT town",
+          "channel": "Stars and Stripes",
+          "url": "https://www.youtube.com/watch?v=NTQLA1UVG40",
+          "duration": "3:52"
+        },
+        {
+          "name": "MOUT 基礎訓練場景",
+          "en": "MOUT Training Fundamentals",
+          "kind": "training",
+          "target": "觀察一個標準 MOUT 訓練場的建物配置與部隊如何分批推進",
+          "dose": "陸戰隊 3rd Battalion, 8th Marine Regiment 在維吉尼亞州 Fort Pickett 進行的訓練部署（Deployment for Training, DFT）課程之一（來源：MiliSource 影片說明）。這支片長度短、場景單純，適合當作城鎮地形特性單元的第二個對照樣本，不重複第一支的多國演習規模。看完後數一數畫面中出現幾種不同的建物外形，思考訓練場為何要蓋成這樣。",
+          "title": "Military Operations on Urbanized Terrain (MOUT) Training",
+          "channel": "MiliSource",
+          "url": "https://www.youtube.com/watch?v=u9WWRtrhX4c",
+          "duration": "2:30"
+        }
+      ]
+    },
+    {
+      "id": "ch7-u2",
+      "name": "建築物接近原則：溝通與安全進入",
+      "type": "overview",
+      "assessment": "看一段部隊接近建築物的畫面，能指出隊伍在進入前做了哪些溝通動作（手勢、口令、清點人數），並說出為什麼『誰進去、誰留在外面掩護』要在踏進門口之前就講清楚，而不是進門之後才決定；也能解釋建築物的每個開口（門、窗、其他出入口）在進入前都算未清查空間，對應到哪些基本處理原則。",
+      "summary": "本單元主課是美國陸軍官方招募頻道，延伸片為媒體拍攝的美軍演練紀實，非法軍體系，講的是建築物接近的通用原則。",
+      "lesson": {
+        "title": "Military Operations in Urban Terrain Training | GOARMY",
+        "channel": "GoArmy",
+        "url": "https://www.youtube.com/watch?v=FGZ2dJQGotM",
+        "duration": "2:03",
+        "why": "美國陸軍官方招募頻道 GoArmy 出品，影片自帶三段章節標記：0:00–0:30 開場、0:30–1:00 室內清房（Room Clearing）、1:00–2:03 建築物清查（Building Clearing）（來源：YouTube 章節標記）。影片說明寫『士兵如何溝通、如何安全進入建築物，以及保護同袍安全的方法』，是這個池子裡少數明確以『接近與進入』為主題、而非單純訓練紀實的影片。"
+      },
+      "drills": [
+        {
+          "name": "101 空降師城鎮突入演練",
+          "en": "101st Airborne MOUT Assault",
+          "kind": "training",
+          "target": "觀察整排規模的部隊如何對一座訓練村發動突入，重點是移動、通聯與武器操作的協調",
+          "dose": "101 空降師 1st Battalion, 187th Infantry Regiment 在路易斯安那州 Fort Polk 的聯合戰備訓練中心（JRTC）輪訓期間，對一座訓練村發動突入演練，畫面由隨隊的美國陸軍作戰攝影士官拍攝，經 Media Magik Entertainment 發布（來源：影片說明）。選這支是因為規模比 GOARMY 那支單一班的示範大得多，能看到排、連層級同時執行『接近與進入』時彼此的間隔與時序。看完後找出畫面裡至少兩條不同的接近路線，思考為什麼要分散而不是全體走同一條路。",
+          "title": "Military Operations on Urban Terrain (MOUT) with 101st Airborne Division",
+          "channel": "Media Magik Entertainment",
+          "url": "https://www.youtube.com/watch?v=TAoIjIVA3-c",
+          "duration": "7:27"
+        }
+      ]
+    },
+    {
+      "id": "ch7-u3",
+      "name": "城鎮戰為何是最難的戰場",
+      "type": "overview",
+      "assessment": "能說出至少兩個讓城鎮戰比開闊地作戰更難的具體原因（例如：掩體同時也是敵人的掩體、垂直空間讓威脅來源變成上下左右都要顧、平民與戰鬥人員混雜難以分辨），並能解釋為什麼同一支訓練有素的部隊，在城鎮環境下的傷亡風險評估會比開闊地更保守。",
+      "summary": "本單元主課是美軍陸戰隊對抗演練紀實，延伸片為美國媒體評論節目，非法軍體系，講的是城鎮戰難點的通用觀察。",
+      "lesson": {
+        "title": "US Marines Urban Warfare Training",
+        "channel": "AiirSource Military",
+        "url": "https://www.youtube.com/watch?v=7LwLpTpJ9Do",
+        "duration": "14:06",
+        "why": "31 陸戰遠征隊（31st MEU）下轄戰車防禦組（Combined Anti-Armor Team）進行的實兵對抗（force-on-force）城鎮戰演練，約 15 人一組分成攻守兩隊，使用 SESAMS 訓練用染色彈對抗（來源：AiirSource Military 影片說明）。選這支當本單元主課是因為時間夠長、又是攻守雙方對抗而非單向演練，能看到防守方也一樣被同一套地形限制住視野與移動。攻守兩方都困在同一種空間裡，這正是城鎮戰特有的處境，不是靠更多兵力或火力就能繞開的限制。"
+      },
+      "drills": [
+        {
+          "name": "美式 MOUT 與英式 FIBUA 的清房邏輯對照",
+          "en": "US MOUT vs British FIBUA Room-Clearing Doctrine",
+          "kind": "doctrine",
+          "target": "理解美軍 MOUT 清房戰術與英軍 FIBUA（Fighting in Built-Up Areas）方法論的差異從何而來",
+          "dose": "Task & Purpose 整理美軍現行 MOUT 室內清房程序的歷史脈絡，並對照英軍 FIBUA（Fighting in Built-Up Areas）的另一套清房方法論，提出『美式做法是否真的比較好』的疑問（來源：影片說明）。這是一支報導／評論型內容，以訪談、資料畫面與旁白整理為主，不是逐步教學片。放在本單元當延伸，是因為它直接處理『為什麼城鎮戰的戰術會分成不同派別』這個問題，呼應本單元的核心：城鎮戰最難的原因之一，是沒有單一公認的最佳解法。看完後寫下兩種方法各自的核心假設是什麼，再想這門課後面幾章的法軍做法比較接近哪一邊。",
+          "title": "Urban Military Operations Explained",
+          "channel": "Task & Purpose",
+          "url": "https://www.youtube.com/watch?v=g-H6p9SsATk",
+          "duration": "20:12"
+        }
+      ]
+    }
+  ]
+}

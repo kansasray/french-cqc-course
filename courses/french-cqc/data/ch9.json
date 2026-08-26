@@ -1,0 +1,122 @@
+{
+  "chapter": "CH9",
+  "title": "CQB 團隊協同與綜合",
+  "units": [
+    {
+      "id": "ch9-u1",
+      "name": "團隊角色分工：誰負責看哪裡",
+      "type": "tactics",
+      "tight": [
+        "進房後每個人只顧自己前方，沒人回頭顧後方死角",
+        "團隊人數少的時候還硬套四人隊形的角色分工"
+      ],
+      "weak": [
+        "corner-fed 跟 center-fed 房間的角色分配差異",
+        "第三、第四人進房後該做什麼"
+      ],
+      "assessment": "看完主課跟兩支延伸片後，自己畫一張四人小組進入一個 center-fed（中央開口）房間的示意圖，標出第一到第四人進門後各自要看的方向跟責任區。畫完後對照國軍演訓報導裡「前進管制官、爆破手、狙擊手」的分工邏輯，指出兩者在角色設計上的共通點是什麼。",
+      "summary": "本單元主課是商業訓練頻道 UF PRO 與退役綠扁帽合作製作，延伸片一支來自同性質商業頻道 Orion Training Group，另一支是台灣新聞報導，皆非法軍體系。",
+      "lesson": {
+        "title": "Single-Cell Corner-Fed and Center-Fed Rooms | Pro's Guide to Team CQB",
+        "channel": "UF PRO",
+        "url": "https://www.youtube.com/watch?v=owpyVYieQJk",
+        "duration": "22:03",
+        "why": "UF PRO 與美國陸軍退役綠扁帽 Kawa Mawlayee 的 2 Alpha Training Group 合作製作的「Pro's Guide to Team CQB」系列一集，22 分 3 秒，12 萬次觀看。片頭附完整章節標記：00:31 行動階段、03:18 角色與責任，後續段落講二人與四人隊形怎麼處理 corner-fed（角落開口）跟 center-fed（中央開口）兩種房型。內容深入到每個角色的溝通與決策邏輯，不只是站位圖解。全片英語講解，搭配真人分解動作示範。"
+      },
+      "drills": [
+        {
+          "name": "國軍六人小組的實際分工",
+          "en": "Taiwan military six-man CQB team role division",
+          "kind": "footage",
+          "target": "看真實部隊怎麼把團隊角色分工落地到具體職務名稱上，對照主課講的抽象角色定義",
+          "dose": "台視新聞 TTV NEWS 報導，3 分 16 秒，18032 次觀看。內容說明國軍特戰部隊六人菁英小組的分工：由前進管制官率隊，配合爆破手、狙擊手提供火力支援，結合不同作戰專長。這是新聞報導性質，不是教學片，看完後把片中提到的職務名稱對應到主課講的「誰在前、誰看哪個方向」角色邏輯。",
+          "title": "國軍強化\"CQB\"演訓! 特戰菁英小組震憾制敵",
+          "channel": "台視新聞 TTV NEWS",
+          "url": "https://www.youtube.com/watch?v=FBF2a9N-NoE",
+          "duration": "3:16"
+        },
+        {
+          "name": "第三、第四人進房後的責任",
+          "en": "Third and fourth man responsibilities during CQB entry",
+          "kind": "technique",
+          "target": "四人隊形裡，前兩人進門後，第三、第四人分別該往哪裡看、該做什麼",
+          "dose": "Orion Training Group 頻道，6 分 5 秒，59183 次觀看。頻道說明裡先講清楚簡化假設：這支片為了解說方便，先不考慮後方警戒等次要因素。重點是第三、第四人進房後要檢查中央區域、掃視隊友視野死角、支援清空房間裡沒被看到的角落。頻道說明欄附官網 OrionTrainingGroup.com、周邊商店 OrionConcepts.Shop 與 Instagram 連結，是商業訓練頻道，不是官方或政府來源。看完後說出第三人跟第四人的動作差異在哪裡。",
+          "title": "FOUR MAN ENTRY TACTICS - WHAT THE 3 AND 4 MAN DO DURING CQB",
+          "channel": "Orion Training Group, LLC",
+          "url": "https://www.youtube.com/watch?v=o0JtDAEFogA",
+          "duration": "6:05"
+        }
+      ]
+    },
+    {
+      "id": "ch9-u2",
+      "name": "隊形節奏與非語言溝通",
+      "type": "tactics",
+      "tight": [
+        "兩人同時移動，中間沒有人維持警戒",
+        "只靠口令溝通，吵雜環境裡口令傳不到就整組卡住"
+      ],
+      "weak": [
+        "非語言手勢在什麼時機取代口令",
+        "兩人小組移動時怎麼維持前後間距"
+      ],
+      "assessment": "看完主課後，自己找一個安靜的房間，用手邊兩件物品代表兩人小組，實際走一次：一人移動時另一人維持警戒，移動到定位後用手勢（不出聲）通知對方換手。走完後說出片中示範的非語言信號，哪一個是「安全，可以前進」、哪一個是「停止，有威脅」。",
+      "summary": "本單元主課與延伸片皆為商業訓練頻道 Orion Training Group 製作，非法軍體系。",
+      "lesson": {
+        "title": "CQB Signaling: Going Non-verbal at the Op",
+        "channel": "Orion Training Group, LLC",
+        "url": "https://www.youtube.com/watch?v=D9I7wx9MOcc",
+        "duration": "16:36",
+        "why": "Orion Training Group 頻道，16 分 36 秒，48529 次觀看。內容專講非語言信號系統：團隊在行動中怎麼用手勢、眼神接觸取代口語溝通，片頭說明這不是唯一標準做法，只是這個團隊慣用的幾種方式，並補充其他團隊的不同做法當對照。這支片直接對應課程要講的「通訊與節奏」主題，是池內少數專門講溝通機制、而不是動作本身的片子。頻道說明欄附官網與 Patreon 訂閱連結，訓練課程與訂閱內容都是付費項目，是商業訓練頻道，不是官方或政府來源。全片英語講解，無實機示範動作，以口述加圖示為主。"
+      },
+      "drills": [
+        {
+          "name": "兩人小組的清房節奏",
+          "en": "Two-man CQB pairs movement rhythm",
+          "kind": "technique",
+          "target": "只有兩個人的時候，怎麼分配原本該由更多人負責的工作，維持清房的節奏跟安全",
+          "dose": "Orion Training Group 頻道，22 分 7 秒，42072 次觀看，是入門概念介紹片。片中強調兩人小組時，每個人都要放棄一部分安全冗餘，因為原本由更大團隊分攤的任務，現在只能兩人分攤。頻道說明欄同樣附官網、Patreon 與訓練課程連結，是商業訓練頻道。看完後說出兩人小組跟四人小組相比，哪個責任區被迫要「賭一把」不去顧。",
+          "title": "Two Man CQB - How To Clear Buildings In Pairs",
+          "channel": "Orion Training Group, LLC",
+          "url": "https://www.youtube.com/watch?v=z5ksdSNRvBg",
+          "duration": "22:07"
+        }
+      ]
+    },
+    {
+      "id": "ch9-u3",
+      "name": "從單兵到團隊：綜合回顧",
+      "type": "tactics",
+      "tight": [
+        "把單兵清房的思維直接套用到團隊行動，錯誤分配責任區",
+        "隊形教學看過就以為學會了，沒有實際走過一次動線"
+      ],
+      "weak": [
+        "整合前面單元教的角色分工、通訊手勢跟清房流程",
+        "分辨教學內容跟報導、科普內容之間的證據等級差異"
+      ],
+      "assessment": "看完主課後，自己口頭總結三件事：一人清房、兩人清房、四人清房這三種規模，責任區怎麼隨人數增加而重新分配；非語言信號在哪個環節最重要；國軍六人小組的職務分工怎麼對應到抽象的角色邏輯。三件事都答得出來，才算完成 CQB 部分的綜合複習。",
+      "summary": "本單元主課是民間教學資源網站的入門教材，延伸片是中文軍事科普節目，都是通識性質補充，非法軍體系。",
+      "lesson": {
+        "title": "Enter and Clear a Room | CQB | Army Flashcards",
+        "channel": "Army Flashcards",
+        "url": "https://www.youtube.com/watch?v=vyNWIcjjG2w",
+        "duration": "2:54",
+        "why": "armyflashcards.com 這個教學資源網站經營的頻道，2 分 54 秒，222 萬次觀看，是流傳已久的一支入門教材。內容濃縮講解班級層級的巡邏編組跟清房、CQB 原則怎麼銜接，片長短，適合放在最後當綜合回顧而不是深入教學。頻道不是官方軍方帳號，是民間製作的教學資源站，說明欄附網站連結供延伸閱讀，沒有第三方業配。全片英語講解，搭配簡單示意圖。"
+      },
+      "drills": [
+        {
+          "name": "國軍城鎮戰訓練總覽",
+          "en": "Taiwan military urban warfare training overview",
+          "kind": "briefing",
+          "target": "把前面單兵到團隊的技巧，放回城鎮作戰的整體場景裡看，理解 CQB 只是其中一環",
+          "dose": "軍武小尖兵頻道（Military Vanguard）第 45 集，5 分鐘，35896 次觀看。內容介紹城鎮作戰的特性、型態，以及跟傳統野戰的差異，並呈現國軍城鎮戰訓練方式與發展方向。這是中文軍事科普節目，不是逐步教學片，適合當作 CQB 主題以外的場景補充。看完後說出片中提到城鎮作戰跟傳統野戰最主要的兩個差異是什麼。",
+          "title": "【軍武小尖兵EP45】CQB城鎮戰訓練",
+          "channel": "軍武小尖兵Military Vanguard",
+          "url": "https://www.youtube.com/watch?v=E81rWw1nawc",
+          "duration": "5:00"
+        }
+      ]
+    }
+  ]
+}

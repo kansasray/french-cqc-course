@@ -1,0 +1,84 @@
+{
+  "chapter": "CH3",
+  "title": "C4 概論：轉向高強度",
+  "units": [
+    {
+      "id": "ch3-u1",
+      "name": "C4 名稱由來與跟 TIOR 的分野",
+      "type": "overview",
+      "assessment": "讀完之後，能用自己的話解釋 C4 全名「combat corps à corps adapté aux combats de haute intensité」（這是訓令與官網採用的拼法；官方影片描述欄的寫法多一個 au 字，指的是同一套系統）的意思，並舉出至少一個 C4 相對 TIOR 放寬限制的具體規定（例如臉部、喉部、生殖器不再是禁區），而不是只會說「C4 比較兇」這種模糊描述；能說出 C4 是在既有 TIOR 架構上發展、始於 2008 年，不是憑空出現的全新體系。",
+      "lesson": {
+        "title": "C4 : une lettre et un chiffre pour parler du \"combat au corps à corps\"",
+        "channel": "Armée de Terre",
+        "url": "https://www.youtube.com/watch?v=A-rAmVYG2Jw",
+        "duration": "1:18",
+        "why": "法國陸軍官方頻道 2018-03-26 上架的定義短片，累積 20,947 次觀看。片中 C4 教官阿茹當（adjudant）Olivier Rebre 親口解釋：C4 全名「combat corps à corps adapté aux combats de haute intensité」（這支影片的字幕拼法，跟 Légifrance 訓令標題與 terre.defense.gouv.fr 官網一致；影片描述欄的寫法多一個 au 字，指的是同一套系統），自 2008 年開始發展，建立在既有的 TIOR 之上。關鍵差異在攻擊部位限制：TIOR 偏向治安維護與群眾控制性質，C4 則明講沒有禁止的攻擊部位，臉部、喉部、生殖器都是合法的要害目標。片中也提到訓練時士兵要穿全套戰術背心、口袋裝滿裝備，不是穿一般迷彩服練習，技術上融合了泰拳、以色列格鬥術與柔術。全片只有 1 分 18 秒，一次看完不會漏掉重點。"
+      },
+      "drills": [
+        {
+          "name": "第三方視角重述 C4 定義",
+          "en": "A creator's explainer restating the C4 definition",
+          "kind": "footage",
+          "target": "用非官方創作者的整理影片交叉核對官方說法有沒有被簡化或走樣",
+          "dose": "非官方軍事類創作者頻道 Mosaïk Cristal 出品，片尾具名兩位製作者 Uranie Tosic 與 Léo Fleurence，不是業配或商業廣告。片中把 C4 定義為「近距離對抗持械敵人的最高技術」，用詞比官方短片更口語，可以拿來檢查一般大眾對 C4 的理解跟官方定義之間有沒有落差。累積 27,411 次觀看，2021-03-04 上架。看完後，把這支片對「C4 是什麼」的講法，跟上一支官方片子的用詞逐句對一次，找出哪些地方講得比較模糊、哪些地方是準確的。",
+          "title": "Le C4, une technique de combat de haute intensité",
+          "channel": "Mosaïk Cristal",
+          "url": "https://www.youtube.com/watch?v=NXSkBkmYukg",
+          "duration": "1:36"
+        }
+      ]
+    },
+    {
+      "id": "ch3-u2",
+      "name": "從海外作戰經驗到 ROE：轉向高強度的背景",
+      "type": "overview",
+      "assessment": "能不看資料說出至少兩個促成法軍轉向高強度近戰訓練的具體背景因素（例如 2015 年巴黎系列恐攻後陸軍長期大規模部署本土、海外戰場交戰條件日趨嚴苛、俄烏戰爭促使歐洲國家重新評估防衛能量），並能講出「高強度戰鬥」在這個脈絡下具體指什麼樣的作戰型態，不是只會複誦「威脅升高」這種空話。",
+      "lesson": {
+        "title": "L'armée française se prépare à mener un combat de haute-intensité - Reportage #cdanslair 09.04.2022",
+        "channel": "C dans l'air - France Télévisions",
+        "url": "https://www.youtube.com/watch?v=P7ae17hYfDw",
+        "duration": "4:10",
+        "why": "法國公共電視 France Télévisions 政論節目《C dans l'air》2022-04-11 播出的專題報導，記者 Mathieu Ligneau 與 Pierre Dehoorne 跟拍一個突擊隊（commando）小組的訓練過程。報導開宗明義點出背景：俄烏戰爭促使歐洲多國重新評估防衛能量，法國陸軍因此準備因應「高強度戰鬥」。這支片提供本章標題「轉向高強度」的政策與時代背景，累積 240,759 次觀看。"
+      },
+      "drills": [
+        {
+          "name": "Major Gérald 現象：C4 教官成為外籍兵團公眾臉孔",
+          "en": "The \"Major Gérald\" phenomenon: a C4 instructor becomes the Legion's public face",
+          "kind": "footage",
+          "target": "觀察 C4 訓練走紅網路後，對外籍兵團招募與公眾形象帶來的效應",
+          "dose": "法新社（AFP）2022-07-12 發布的人物報導，開場就講「不到三年，Major Gérald 的 YouTube 影片衝到上百萬觀看，成為外籍兵團在網路上的臉孔」。這支片本身不是技術教學，是新聞媒體對 C4 教官走紅現象的側寫，可以跟 CH4 收錄的 Major Gérald 持槍近戰教學對照著看：同一個人，一邊是教學內容，一邊是媒體怎麼報導這個人。累積 22,783 次觀看。看完後想一下：一個教官的教學影片能在三年內衝上百萬觀看，這件事本身說明了社會對「近身格鬥」內容的興趣有多大，跟前面 ROE、政策轉向的討論放在一起看。",
+          "title": "\"Major Gérald\", militaire de la légion étrangère et star sur YouTube | AFP",
+          "channel": "AFP",
+          "url": "https://www.youtube.com/watch?v=G3_DXtYj1mg",
+          "duration": "1:31"
+        }
+      ]
+    },
+    {
+      "id": "ch3-u3",
+      "name": "教官體系建立：從士官訓練到指標教官",
+      "type": "overview",
+      "assessment": "能講出法軍推動 C4 訓練體系時，除了技術本身還同步做了哪些制度性工作（例如面向全體士官的普及訓練、公開表揚不同背景的教官人選），並能說明為什麼「教官夠不夠、教得對不對」對一套近戰體系能不能真的落地全軍很關鍵，不是只在意技術招式本身。",
+      "lesson": {
+        "title": "Formation des sous-officiers au C4",
+        "channel": "Armée de Terre",
+        "url": "https://www.youtube.com/watch?v=-I9ZYGF2zfE",
+        "duration": "1:05",
+        "why": "法國陸軍官方頻道 2019-02-09 上架，片頭就寫明背景：「自 2015 年恐怖攻擊以來，陸軍長期大規模部署在法國本土，同時海外各戰區的交戰條件也日趨嚴苛」。片中強調 C4 是「回歸本源」（un retour aux sources），沿用既有格鬥技法而非發明新招式，目標是在 0 到 5 公尺的近距離對抗中壓制敵人、動用一切可用武器（徒手、就地取材武器、刀械、制式武裝）。這支片紀錄的是面向全體士官的 C4 普及訓練，是制度落地、而不是單一教官個人教學的證據，累積 62,089 次觀看。"
+      },
+      "drills": [
+        {
+          "name": "首位女性 C4 指標教官：士官長 Eugénie",
+          "en": "The first female C4 lead instructor: Sergeant-Chief Eugénie",
+          "kind": "briefing",
+          "target": "認識 C4 教官體系裡具體的人，而不是只看抽象的訓練政策",
+          "dose": "陸軍官方頻道在 2021 年 3 月 8 日「國際婦女權益日」發布的人物側寫，標記 #JournéeDroitsDesFemmes。片中說明士官長 Eugénie 是 C4 的指標教官（moniteur/instructeur），影片重申 C4 訓練鎖定 0 到 5 公尺的近距離對抗，並且刻意在接近實戰的疲勞、地形與裝備條件下訓練，不是在乾淨的道館裡練習。累積 65,591 次觀看。看完後對照上一支「士官普及訓練」影片，想一下同一套訓練體系裡，個別教官（尤其是打破傳統形象的教官）扮演什麼角色。",
+          "title": "Sergent-Chef Eugénie - Instructeur C4",
+          "channel": "Armée de Terre",
+          "url": "https://www.youtube.com/watch?v=o6IG2TUJhgk",
+          "duration": "1:19"
+        }
+      ]
+    }
+  ]
+}

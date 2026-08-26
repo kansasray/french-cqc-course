@@ -1,0 +1,128 @@
+{
+  "chapter": "CH5",
+  "title": "小部隊戰術基礎",
+  "units": [
+    {
+      "id": "ch5-u1",
+      "name": "法軍二人／三人戰術編組：binôme 與 trinôme",
+      "type": "tactics",
+      "tight": [
+        "兩人同時鎖定同一個方向，留下另一側死角沒人顧",
+        "走廊轉角搶快，沒先做角度確認就衝進新空間"
+      ],
+      "weak": [
+        "交叉口的三角警戒分工",
+        "口令與手勢的簡短溝通"
+      ],
+      "assessment": "看完兩支示範後，自己在紙上畫出三人小組進入一個丁字型走廊路口時，三人分別該面向哪個方向、誰先移動、誰負責看哪個死角。畫完後對照影片重看一次交叉點的處理，檢查有沒有出現兩人同時看同一個方向、另一側死角沒人顧的情形。",
+      "lesson": {
+        "title": "CQB en trinôme | Tactiques expliquées",
+        "channel": "Khimaira Strategy Tactics",
+        "url": "https://www.youtube.com/watch?v=jaFUOTbyYvI",
+        "duration": "6:49",
+        "why": "Khimaira Strategy Tactics 是一個法語戰術訓練頻道，這支 2025 年 9 月上傳，6 分 49 秒，53045 次觀看。內容講三人小組（trinôme）在密閉空間交戰時怎麼分配角度、溝通跟協調，這是法軍近身戰鬥小部隊編組的核心單位之一。頻道說明裡講得很直接：目標是給出理解每個動作背後邏輯的鑰匙，不是給一套固定公式，因為每個情況都不一樣。全片法語發音，沒有中文字幕，重點看畫面上誰先移動、誰留守觀察哪個方向即可。頻道是民間專業戰術訓練團隊經營，不是法國陸軍官方帳號，說明欄的 Patreon 與網路商店連結是頻道自己的商業模式，這支片子本身沒有第三方業配。"
+      },
+      "drills": [
+        {
+          "name": "走廊與線形空間交戰",
+          "en": "Corridor engagement in trinôme",
+          "kind": "technique",
+          "target": "三人小組在走廊、通道等線形空間裡的角度分工與溝通",
+          "dose": "同一頻道 Khimaira 2025 年 12 月上傳，4 分 51 秒，22491 次觀看，是上一支的姊妹作，改講走廊這種線形空間的交戰邏輯。看完後在腦中重演一次三人怎麼分配走廊兩側與盡頭的觀察角度，說出誰先移動、誰留在後方掩護。",
+          "title": "Comment combattre dans un couloir",
+          "channel": "Khimaira Strategy Tactics",
+          "url": "https://www.youtube.com/watch?v=D_esQsw_PRg",
+          "duration": "4:51"
+        },
+        {
+          "name": "兩人小組遭遇伏擊反應",
+          "en": "Two-man fire team ambush reaction",
+          "kind": "technique",
+          "target": "兩人小組（binôme）被伏擊瞬間的反應動作與相互掩護",
+          "dose": "戰術服裝品牌 UF PRO 自家頻道 2018 年上傳，2 分 31 秒，觀看數很高（1,648,520 次），是他們「Pro's Guide to Tactical Shooting」系列的一支，屬於品牌自製教學內容。看完後說出兩人各自的第一個反應動作是什麼、誰先開火誰先移動，片子很短可以連看兩次確認順序。",
+          "title": "Two-Man Fire Team Tactics",
+          "channel": "UF PRO",
+          "url": "https://www.youtube.com/watch?v=WH5If-S_bc0",
+          "duration": "2:31"
+        }
+      ]
+    },
+    {
+      "id": "ch5-u2",
+      "name": "戰鬥班與隊形：groupe de combat、fire team formations",
+      "type": "tactics",
+      "tight": [
+        "隊形固定套用，不隨地形或伏擊方向調整"
+      ],
+      "weak": [
+        "楔形與縱隊之間的即時轉換"
+      ],
+      "assessment": "看完隊形教學後，自己講出楔形（wedge）跟縱隊（file）分別適合什麼地形、遇到伏擊時哪一種隊形比較快展開火力反應。再看一次法軍戰鬥班的第一人稱片段，指出畫面裡的隊形跟你剛剛講的定義對不對得上。",
+      "lesson": {
+        "title": "Team and Squad Tactics: Fire Team and Squad Formations",
+        "channel": "Silver Beaty - Army ROTC",
+        "url": "https://www.youtube.com/watch?v=eXw-aWM1lmg",
+        "duration": "33:44",
+        "why": "頻道主是美國陸軍 ROTC（後備軍官訓練團）學員，把 2024/25 學年課綱裡「班與排戰術：基本隊形與行動」這堂課錄成螢幕分享講解，33 分 44 秒，2025 年 2 月上傳，觀看數不高（1098 次）但內容是直接複誦官方課綱，不是自創說法。片中先複習掩蔽與隱蔽的差別、三種個人戰場運動技巧（高姿匍匐、低姿匍匐、快跑），再講楔形（wedge）跟縱隊（file）兩種火力組隊形，以及縱隊、橫隊、散開三種班級隊形。這是美軍體系的通識教材，不是法軍原文，用來建立「隊形怎麼分類、什麼時候用哪一種」的基本語彙，跟法軍 groupe de combat 的隊形邏輯可以互相對照。全片英語發音，時間較長（33 分半），是螢幕簡報加口述，沒有動作示範畫面。"
+      },
+      "drills": [
+        {
+          "name": "戰鬥班第一人稱視角",
+          "en": "Groupe de combat POV immersion",
+          "kind": "footage",
+          "target": "感受法軍戰鬥班在 CENZUB 裡的第一人稱移動節奏與間距",
+          "dose": "法國陸軍官方頻道 2015 年上傳，只有 1 分 05 秒，44385 次觀看，是一支第一人稱沉浸式短片。看完後說出畫面裡看到幾個人、彼此間隔大概多遠，跟上一支教學片講的隊形距離做對照。",
+          "title": "Vivez une minute au coeur d'un groupe de combat",
+          "channel": "Armée de Terre",
+          "url": "https://www.youtube.com/watch?v=0rHt4rHglD4",
+          "duration": "1:05"
+        }
+      ]
+    },
+    {
+      "id": "ch5-u3",
+      "name": "火力與機動：跳躍掩護前進（bounding overwatch）",
+      "type": "tactics",
+      "tight": [
+        "兩組同時移動，火力出現空窗",
+        "跳躍距離抓太長，暴露在火力下的時間變長"
+      ],
+      "weak": [
+        "移動—掩護的口令交接",
+        "抵達掩蔽點後的火力搜索"
+      ],
+      "assessment": "看完後，用手邊兩個物品當成兩個戰鬥小組，自己走一次跳躍掩護前進的交替節奏：一組移動時另一組必須維持觀察與火力掩護，移動組到定位喊話後才輪到對方移動。走完一輪後回頭檢查有沒有兩組同時在移動、火力出現空窗的錯誤。",
+      "lesson": {
+        "title": "Squad Hasty Attack II: Maneuver by Bounding Overwatch",
+        "channel": "Max Velocity Tactical",
+        "url": "https://www.youtube.com/watch?v=xlqXM4as_qg",
+        "duration": "16:00",
+        "why": "Max Velocity Tactical 是美國一間民間戰術訓練公司，這支 2019 年上傳，16 分鐘，3548 次觀看，是「班級急襲」系列的續集，專講跳躍掩護前進（bounding overwatch）：移動中一組維持觀察與火力掩護、另一組前進到下一個掩蔽點再互換角色。片中用沙盤模型（士兵公仔）示範動線與交替節奏，比真人拍攝更容易看清楚隊形跟位置關係。描述欄放了公司自己出版的教材《Small Unit Tactics》連結，是自家出版品置入，不是第三方業配。全片英語發音，教學語氣清楚，這個「移動—掩護」交替節奏是後面城鎮戰單元裡『固定—機動—戰鬥』說法的基礎版本。"
+      },
+      "drills": [
+        {
+          "name": "美軍火力組攻擊與機動實拍",
+          "en": "USMC fire-team attack & maneuver training footage",
+          "kind": "training",
+          "target": "官方訓練場記錄的火力組攻擊與機動實況，對照用（非法軍體系）",
+          "dose": "2016 年 11 月在吉布地訓練場拍攝，美國海軍陸戰隊官方戰鬥攝影，片頭有攝影師具名（Staff Sgt. David L. Proffitt），7 分 06 秒，19758 次觀看，經由民間彙整頻道 Gung Ho Vids 轉載（該頻道描述欄有 Amazon 聯盟連結，屬於一般業配，跟本片內容無關）。看完後比較這支的攻擊—機動節奏跟前面 Khimaira 教學片的差異在哪裡，注意這是美軍體系，不是法軍 binôme/trinôme 的編組邏輯。",
+          "title": "Fire-Team Attack & Maneuver Training • U.S. Marines",
+          "channel": "Gung Ho Vids",
+          "url": "https://www.youtube.com/watch?v=b3Y3XsqM9F0",
+          "duration": "7:06"
+        },
+        {
+          "name": "跳躍掩護前進基礎動作",
+          "en": "Bounding overwatch basic technique",
+          "kind": "technique",
+          "target": "跳躍掩護前進最基本的單一動作示範",
+          "dose": "這支 2008 年上傳，頻道資訊很少、說明欄只有一句話，年代已經很舊，只當作動作示範的補充參考，不當核心教材。看完後跟主課 Max Velocity Tactical 的沙盤教學做對照，確認兩者說的交替節奏是不是一致。",
+          "title": "Bounding Overwatch",
+          "channel": "Thomas Grace",
+          "url": "https://www.youtube.com/watch?v=r6nVaFF233E",
+          "duration": "2:33"
+        }
+      ]
+    }
+  ]
+}
