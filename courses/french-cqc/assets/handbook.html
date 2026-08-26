@@ -1,0 +1,1310 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>法軍近身戰鬥與城鎮作戰課 — 講義與章末測驗</title>
+<meta name="description" content="法軍近身戰鬥與城鎮作戰課的自學講義:九章導讀、章末測驗、合法實作出口指引。">
+<meta name="robots" content="noindex">
+<style>
+  :root{
+    color-scheme: light dark;
+    --bg:#faf7f1;
+    --bg-card:#ffffff;
+    --fg:#241f1a;
+    --fg-muted:#5d564a;
+    --border:#ddd2bd;
+    --accent:#7a3324;
+    --tag-bg:#efe6d8;
+    --link:#7a3324;
+    --code-bg:#f1ece1;
+    --danger:#8a3b1f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#17140f;
+      --bg-card:#221d17;
+      --fg:#eee7db;
+      --fg-muted:#b9ac97;
+      --border:#3a332a;
+      --accent:#e0a370;
+      --tag-bg:#2c261d;
+      --link:#e0a370;
+      --code-bg:#1e1a14;
+      --danger:#e79b7a;
+    }
+  }
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif;
+    line-height:1.85;
+    overflow-wrap:anywhere;
+  }
+  a{color:var(--link);}
+  .site-header{
+    border-bottom:1px solid var(--border);
+    padding:14px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    flex-wrap:wrap;
+    background:var(--bg-card);
+    position:sticky;
+    top:0;
+    z-index:5;
+  }
+  .site-header .home{color:var(--link);text-decoration:none;font-weight:700;}
+  .site-header .home:hover{text-decoration:underline;}
+  .site-header .tag{font-size:.8rem;color:var(--fg-muted);}
+  .page{max-width:760px;margin:0 auto;padding:28px 20px 100px;}
+  h1{font-size:1.6rem;line-height:1.4;margin:8px 0 4px;}
+  h1 .eyebrow{display:block;font-size:.85rem;font-weight:600;letter-spacing:.06em;color:var(--fg-muted);text-transform:uppercase;margin-bottom:6px;}
+  .lede{color:var(--fg-muted);font-size:1rem;margin:0 0 28px;}
+  .intro{
+    background:var(--bg-card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:18px 20px;
+    margin-bottom:28px;
+  }
+  .intro p{margin:0 0 12px;}
+  .intro p:last-child{margin-bottom:0;}
+  .toc{
+    background:var(--bg-card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:16px 20px 12px;
+    margin-bottom:32px;
+  }
+  .toc h2{margin:0 0 10px;font-size:1rem;}
+  .toc ol{columns:2;column-gap:24px;padding-left:1.3em;margin:0;}
+  .toc li{break-inside:avoid;margin-bottom:6px;font-size:.95rem;}
+  .toc a{text-decoration:none;}
+  .toc a:hover{text-decoration:underline;}
+  @media (max-width:520px){ .toc ol{columns:1;} }
+
+  .chapter{margin:52px 0 0;padding-top:20px;border-top:3px solid var(--border);}
+  .chapter .chapter-code{display:block;font-size:.8rem;letter-spacing:.08em;color:var(--fg-muted);text-transform:uppercase;margin-bottom:2px;}
+  .chapter h2{font-size:1.35rem;color:var(--accent);margin:0 0 14px;}
+  .chapter h3{font-size:1.05rem;margin:26px 0 10px;}
+  .reading p{margin:0 0 1em;}
+
+  ol.quiz{list-style:none;margin:0;padding:0;counter-reset:q;}
+  .quiz-item{
+    background:var(--bg-card);
+    border:1px solid var(--border);
+    border-radius:10px;
+    padding:14px 16px;
+    margin:0 0 14px;
+  }
+  .quiz-item .q{font-weight:700;margin:0 0 8px;}
+  ul.opts{list-style:none;padding-left:0;margin:0 0 10px;}
+  ul.opts li{margin:0 0 4px;}
+  details.ans summary{cursor:pointer;color:var(--link);font-weight:600;}
+  details.ans summary:hover{text-decoration:underline;}
+  details.ans .body{margin-top:10px;padding:10px 12px;background:var(--code-bg);border-radius:8px;font-size:.95rem;}
+  details.ans .body p{margin:0 0 8px;}
+  details.ans .body p:last-child{margin-bottom:0;}
+
+  .practice{
+    border-left:3px solid var(--accent);
+    padding:2px 0 2px 14px;
+    margin:0 0 4px;
+  }
+  .practice p{margin:0 0 10px;}
+  .practice .safety{color:var(--danger);font-size:.92rem;}
+  .practice .safety::before{content:"安全提醒: ";font-weight:700;}
+
+  .appendix{margin-top:60px;padding-top:20px;border-top:3px solid var(--border);}
+  .appendix h2{color:var(--accent);}
+  dl.glossary{margin:0;}
+  dl.glossary dt{font-weight:700;margin-top:14px;}
+  dl.glossary dd{margin:2px 0 0;color:var(--fg);}
+  .sources h3{margin-top:28px;}
+  .sources ul{padding-left:1.3em;}
+  .sources li{margin-bottom:6px;}
+  .sources .note{color:var(--fg-muted);font-size:.9rem;}
+
+  footer.page-footer{
+    margin-top:60px;
+    padding-top:20px;
+    border-top:1px solid var(--border);
+    color:var(--fg-muted);
+    font-size:.9rem;
+  }
+  footer.page-footer a{color:var(--link);}
+
+  table{overflow-x:auto;display:block;max-width:100%;}
+  pre{overflow-x:auto;max-width:100%;white-space:pre-wrap;}
+  img{max-width:100%;}
+
+  @media print{
+    body{background:#fff;color:#000;}
+    .site-header{position:static;}
+    .toc{display:none;}
+    a{color:#000;text-decoration:underline;}
+    .quiz-item{break-inside:avoid;border-color:#000;}
+    .chapter{break-before:page;}
+    details.ans{page-break-inside:avoid;}
+    details:not([open]) > summary ~ *{display:block !important;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="home" href="./">← 回課程首頁</a>
+  <span class="tag">法軍近身戰鬥與城鎮作戰課 · 講義</span>
+</header>
+
+<div class="page">
+  <h1><span class="eyebrow">自學講義與章末測驗</span>法軍近身戰鬥與城鎮作戰課</h1>
+  <p class="lede">九章導讀、章末測驗、合法實作出口指引——這份講義的每一句事實，都來自課程網站已經查證過的資料，沒有引入新的研究或宣稱。</p>
+
+  <div class="intro">
+    <p>這份講義是「法軍近身戰鬥與城鎮作戰課」網站的自學教材補充頁，供想要系統性複習九章內容、或想用測驗檢查自己有沒有讀懂的人使用。每一章的導讀，是把課程網站裡三個單元的官方影片說明、教官示範內容跟延伸片的查證重點，整理成一段連貫的敘事——事實依據全部來自課程原始資料，沒有引入新的查證或宣稱。讀完導讀，可以做章末的 5 到 6 題測驗，答案摺疊在題目下方，點開才看得到，附解析。</p>
+    <p>跟課程網站的立場一樣，這份講義也要先講清楚一件事：文字與影片能講清楚招式的原理、體系的沿革，還有戰術取捨背後的邏輯，但講不了對抗中真正重要的東西——距離感、力道回饋、臨場判斷。這幾樣只有在合格教練監督與安全防護下的實際對練才學得到，不是看完一份講義或一支影片就能學會。每一章最後附上「想練這章，去哪找」，指向合法的實作管道，但選擇場館、確認教練資格是讀者自己的功課，這份講義不做任何推薦背書。附錄整理了課程裡出現的專有名詞跟官方來源連結，供查證用。</p>
+  </div>
+
+  <nav class="toc" aria-label="章節目錄">
+    <h2>目錄</h2>
+    <ol>
+      <li><a href="#ch1">CH1　法軍近身格鬥體系總覽</a></li>
+      <li><a href="#ch2">CH2　TIOR：防衛與控制技術</a></li>
+      <li><a href="#ch3">CH3　C4 概論：轉向高強度</a></li>
+      <li><a href="#ch4">CH4　C4 實戰：全副武裝格鬥與持槍近戰</a></li>
+      <li><a href="#ch5">CH5　小部隊戰術基礎</a></li>
+      <li><a href="#ch6">CH6　法軍城鎮作戰與 CENZUB</a></li>
+      <li><a href="#ch7">CH7　MOUT 城鎮作戰原則</a></li>
+      <li><a href="#ch8">CH8　CQB 基礎</a></li>
+      <li><a href="#ch9">CH9　CQB 團隊協同與綜合</a></li>
+      <li><a href="#glossary">附錄：名詞表與官方來源</a></li>
+    </ol>
+  </nav>
+
+  <!-- ================= CH1 ================= -->
+  <section class="chapter" id="ch1">
+    <span class="chapter-code">CH1</span>
+    <h2>法軍近身格鬥體系總覽</h2>
+    <div class="reading">
+      <p>法軍近身格鬥的正式名稱不是一開始就叫 TIOR。二戰式的舊制度稱為 CAC（Combat au Corps à Corps，近身格鬥），後來被 TIOR（Techniques d'Interventions Opérationnelles Rapprochées，近身作戰介入技術）取代。法國陸軍官方頻道 2013 年的定調短片標明「TIOR 不只是一種格鬥運動」：融合拳擊、馬伽術（krav maga）等技法，目的是制伏（neutraliser）對手，不是得分。</p>
+      <p>TIOR 的核心是等比例回應：軍事體育學院官方頻道明講，TIOR 適用於 0 到 15 公尺，要依對手攻擊的強度與暴力程度調整回應層級。楓丹白露官方示範片連續呈現從輕度控制到重度制伏的分階流程，對應同一原則。第 92 步兵團官方頻道 2021 年寫得直接：「TIOR 最近由 C4 補強，C4 對特種部隊與步兵更具攻擊性與主動性」，用詞是補強不是取代，C4 完整故事留待 CH3。Légifrance 另查得到的 2013 年訓令（37519 號），規範的其實是 C4 的訓練內容，不能拿來當 TIOR 等比例原則的法源。</p>
+      <p>法律框架不只在國內適用。EUTM RCA（歐盟駐中非訓練團）官方頻道顯示，法軍教官教友邦部隊 TIOR 時，建立在歐盟與地主國雙重法律授權之上。國內的 TIOR 教官資格也有明確認證鏈：軍事體育學院的 CNSD 聯合教官班由陸海空三軍加憲兵一起受訓，結訓教官負責單位的基礎技術訓練模組（FTE），這是執行國內哨兵任務（mission Sentinelle）的前置資格。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. CAC 與 TIOR 的關係是？</p>
+        <ul class="opts">
+          <li>A. TIOR 取代 CAC 成為現行制度</li>
+          <li>B. CAC 是 TIOR 教官的暱稱</li>
+          <li>C. 兩者同時並行，分別給不同兵科用</li>
+          <li>D. CAC 是 C4 的舊稱</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>CAC（Combat au Corps à Corps）是二戰式的舊制度，已被 TIOR 取代成為現行制度，對應本章「從 CAC 到 TIOR：名稱與定位的轉變」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. 一名法軍士兵在近距離遭遇低強度的推擠挑釁，依 TIOR 等比例原則，合理的第一反應應該是？</p>
+        <ul class="opts">
+          <li>A. 直接施展過肩摔等重度制伏動作</li>
+          <li>B. 不理會，任由情勢發展</li>
+          <li>C. 先以架開、壓制等輕度控制回應，視對方升級再升級</li>
+          <li>D. 立即使用致命武力</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>等比例原則要求依對手攻擊的強度與暴力程度分級回應，楓丹白露示範片呈現的正是從輕度控制到重度制伏的分階流程，對應本章「等比例原則：依威脅強度分級應對」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. Légifrance 上那份 2013 年訓令（37519 號）實際規範的是？</p>
+        <ul class="opts">
+          <li>A. TIOR 的等比例原則</li>
+          <li>B. C4 的訓練內容</li>
+          <li>C. 使用武力的一般性法律準則</li>
+          <li>D. 憲兵的近身控制術 MSAA</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>這份訓令規範的是 C4（放寬打擊部位限制的那一套）的訓練內容，不是 TIOR 的等比例原則、也不是一般性的使用武力準則，本課策展時特別查證過這一點，見「等比例原則」小節的說明。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. 第 92 步兵團官方頻道影片描述裡，TIOR 與 C4 的關係用詞是？</p>
+        <ul class="opts">
+          <li>A. 取代</li>
+          <li>B. 淘汰</li>
+          <li>C. 合併</li>
+          <li>D. 補強</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>原文是「Le TIOR a été récemment complété par le C4」，用詞是補強，不是取代，見「等比例原則：依威脅強度分級應對」小節裡「部隊訓練實況」的說明。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 法軍教官在中非為 EUTM 訓練團教授 TIOR 給友邦部隊，這個教學行動的法律授權基礎是？</p>
+        <ul class="opts">
+          <li>A. 只需法國國內法即可</li>
+          <li>B. 只需地主國同意即可</li>
+          <li>C. 同時需要歐盟與地主國的雙重法律授權</li>
+          <li>D. 不需要特別法律授權，純屬技術交流</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>EUTM RCA 官方頻道呈現的國際訓練任務，建立在歐盟與地主國雙重法律授權之上，對應本章「使用武力的法律框架：從國內訓令到海外任務」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. CNSD 聯合教官班的受訓對象是？</p>
+        <ul class="opts">
+          <li>A. 陸海空三軍加憲兵</li>
+          <li>B. 只有陸軍</li>
+          <li>C. 陸海空三軍</li>
+          <li>D. 只有憲兵</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>軍事體育學院官方頻道的 CNSD 教官班影片描述寫明是陸海空三軍加憲兵聯合舉辦，結訓教官負責單位的 FTE 模組，是執行 Sentinelle 哨兵任務的前置資格，對應「使用武力的法律框架」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>這章談的是體系沿革與法律框架，沒有對應的招式可以直接對練。想從基礎開始接觸近身格鬥動作，可以找合格的柔道、柔術、拳擊或泰拳道館的入門班，由具備認證資格的教練帶。</p>
+      <p class="safety">近身格鬥的距離感與力道拿捏，只能在教練監督與護具齊全的環境下累積，缺乏指導時不建議嘗試。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH2 ================= -->
+  <section class="chapter" id="ch2">
+    <span class="chapter-code">CH2</span>
+    <h2>TIOR：防衛與控制技術</h2>
+    <div class="reading">
+      <p>TIOR 的徒手基本功從距離控制開始。外籍兵團官方頻道 Major Gérald 系列第四集，拆解移動步法、前滾翻、後滾翻等動作，重點是在近身距離內維持平衡——這是後面擒拿制伏技術的地基。CENTAC（第一獵兵營戰鬥訓練中心）官方紀實可對照基本功用在多大規模的場景：這座聯兵整合訓練場每年輪訓動員最多約 900 名官兵。新兵初訓畫面跟資深教官熟練動作的落差，本身就是學習曲線的證據。</p>
+      <p>擒拿與制伏教學核心，是 Major Gérald 督導第 1 外籍騎兵團「TIOR 教官」（moniteurs）受訓的官方紀錄，受訓對象是即將成為教官的資深士兵。片頭提醒學員先穿護具、熱身、擺架式——這是訓練安全準備，管的是訓練傷害風險，跟等比例原則（管回應威脅強度分級）是兩件不同的事。同一位教官在《Karaté Bushido》專訪裡，則側重個人故事與訓練理念，不是技術教學片。</p>
+      <p>TF1 新聞報導指出，法軍因應烏克蘭與加薩等現行衝突型態，重新加強壕溝戰與地下戰（souterrain）的近身訓練。另外，憲兵（Gendarmerie）有自己一套近身控制術系統 MSAA（近身逮捕與制伏術），跟陸軍 TIOR 是不同命名系統——本課策展時查不到 MSAA 官方或教官來源的專屬教學片，只能靠一支補習班頻道提供養成路徑的框架脈絡。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. Major Gérald 系列第四集講的基本功動作，核心重點是什麼？</p>
+        <ul class="opts">
+          <li>A. 打擊力量</li>
+          <li>B. 心理素質</li>
+          <li>C. 武器操作</li>
+          <li>D. 距離控制</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>移動步法、前滾翻、後滾翻等動作的重點是怎麼在近身距離內維持平衡，對應「徒手基本功與距離控制」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. CENTAC 訓練中心每年輪訓動員的官兵人數量級大約是？</p>
+        <ul class="opts">
+          <li>A. 90 人</li>
+          <li>B. 900 人</li>
+          <li>C. 9000 人</li>
+          <li>D. 90000 人</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>陸軍官方頻道的 CENTAC 影片描述提到每年輪訓動員最多約 900 名官兵，放在「徒手基本功與距離控制」小節做規模對照，不是替代主課。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. 學員在示範擒拿制伏動作前，片頭提醒的護具、熱身、架式三件事，屬於什麼性質？</p>
+        <ul class="opts">
+          <li>A. 訓練安全準備，跟等比例原則是不同的事</li>
+          <li>B. 等比例原則的一部分</li>
+          <li>C. 純粹的儀式，沒有實質作用</li>
+          <li>D. 只適用於資深教官</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>這是訓練安全準備，管的是訓練傷害風險；等比例原則管的是回應威脅的強度分級，兩者不能混為一談，對應「擒拿與制伏：Major Gérald 教學系列」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. 憲兵（Gendarmerie）的近身控制術系統名稱是？</p>
+        <ul class="opts">
+          <li>A. TIOR</li>
+          <li>B. C4</li>
+          <li>C. MSAA</li>
+          <li>D. CAC</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>MSAA（近身逮捕與制伏術）是憲兵自己的命名系統，跟陸軍的 TIOR 不同，對應「延伸視角：媒體報導與憲兵培訓中的近戰訓練現況」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 這門課為什麼在 CH2 收錄一支公職考試補習班拍的憲兵養成影片？</p>
+        <ul class="opts">
+          <li>A. 因為它是官方憲兵頻道</li>
+          <li>B. 因為它示範了 MSAA 技術動作</li>
+          <li>C. 因為它的觀看數最高</li>
+          <li>D. 因為查無官方或教官來源的 MSAA 專屬教學片，這支至少提供養成路徑框架</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>這支片不是官方來源，也不示範 MSAA 技術本身，只提供憲兵養成教育流程的框架脈絡，本課誠實交代了這個供給缺口，見「延伸視角」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. TF1 新聞報導指出，法軍近期重新加強哪一類近身訓練？</p>
+        <ul class="opts">
+          <li>A. 空降滲透</li>
+          <li>B. 壕溝與地下戰</li>
+          <li>C. 海上登陸</li>
+          <li>D. 高山作戰</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>報導指出法軍因應烏克蘭與加薩等現行衝突的型態，重新加強壕溝戰與地下戰（souterrain）的近身訓練，對應「延伸視角」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>想練這章示範的距離控制、擒拿與制伏基本功，合格的柔道、柔術或綜合格鬥道館的入門班是可行的起點，這些武術系統本身就以近身控制技術為核心。</p>
+      <p class="safety">擒拿類動作對關節與頸部的風險不低，務必由教練逐步帶，沒有防護與監督時不建議操作。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH3 ================= -->
+  <section class="chapter" id="ch3">
+    <span class="chapter-code">CH3</span>
+    <h2>C4 概論：轉向高強度</h2>
+    <div class="reading">
+      <p>C4 不是憑空出現，而是 2008 年開始在既有 TIOR 架構上發展的後續系統。法國陸軍官方定義短片裡，C4 教官阿茹當（adjudant）Olivier Rebre 解釋全名——訓令與官網拼法是「combat corps à corps adapté aux combats de haute intensité」（官方影片描述欄多一個 au 字，指同一套系統）。跟 TIOR 的差異在攻擊部位限制：TIOR 偏治安維護性質，C4 則沒有禁止的攻擊部位，臉部、喉部、生殖器都是合法目標，技術融合泰拳、Krav Maga 與柔術。非官方頻道 Mosaïk Cristal 把 C4 講得更口語：「近距離對抗持械敵人的最高技術」——這是該頻道自己的說法，不是官方定調。</p>
+      <p>轉向高強度的背景，官方陸軍頻道說得直接：自 2015 年恐攻以來，陸軍長期大規模部署本土，海外戰區交戰條件也日趨嚴苛。《C dans l'air》2022 年報導補上一塊：俄烏戰爭促使歐洲多國重新評估防衛能量。C4 被定位成「回歸本源」（un retour aux sources）——沿用既有格鬥技法，不是發明新招式，目標是在 0 到 5 公尺近距離對抗中壓制敵人，動用一切可用武器。</p>
+      <p>C4 訓練體系的建立不只是技術層面。陸軍官方紀錄了面向全體士官的普及訓練，以及士官長 Eugénie 這樣的指標教官——她是 C4 首位女性指標教官，片中重申訓練鎖定 0 到 5 公尺，並刻意在接近實戰的疲勞、地形與裝備條件下進行。教官走紅網路的現象也被法新社報導過：Major Gérald 的 YouTube 影片不到三年衝上百萬觀看，成為外籍兵團在網路上的臉孔。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. C4 這套系統始於哪一年、建立在哪套既有系統之上？</p>
+        <ul class="opts">
+          <li>A. 2015 年，獨立於 TIOR 之外</li>
+          <li>B. 2008 年，建立在 TIOR 基礎上</li>
+          <li>C. 2022 年，取代 TIOR</li>
+          <li>D. 1990 年代，源自 CAC</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>C4 教官 Olivier Rebre 在官方定義短片裡說明 C4 自 2008 年開始發展，建立在既有的 TIOR 之上，對應「C4 名稱由來與跟 TIOR 的分野」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. 相對於 TIOR，C4 在攻擊部位限制上的具體差異是？</p>
+        <ul class="opts">
+          <li>A. C4 沒有禁止的攻擊部位，臉部、喉部、生殖器都是合法目標</li>
+          <li>B. C4 增加更多禁區</li>
+          <li>C. 兩者限制完全相同</li>
+          <li>D. C4 只允許打擊軀幹</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>官方定義短片明講 C4 沒有禁止的攻擊部位，這是相對於治安維護取向的 TIOR 最具體的差異，對應「C4 名稱由來與跟 TIOR 的分野」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. C4 官方定位為「回歸本源」（un retour aux sources）的意思最接近下列何者？</p>
+        <ul class="opts">
+          <li>A. 發明了一套全新的招式系統</li>
+          <li>B. 回到二戰時期的 CAC 訓練</li>
+          <li>C. 放棄所有既有技法重新設計</li>
+          <li>D. 沿用既有格鬥技法，不是從零發明新招式</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>陸軍官方頻道「面向全體士官的 C4 普及訓練」影片強調 C4 是回歸本源、沿用既有格鬥技法，對應「教官體系建立：從士官訓練到指標教官」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. 一支非官方創作者頻道把 C4 描述成「近距離對抗持械敵人的最高技術」，這句話的性質是？</p>
+        <ul class="opts">
+          <li>A. 法國陸軍官方定調用語</li>
+          <li>B. Légifrance 訓令的法定用語</li>
+          <li>C. 該創作者頻道自己的口語化說法，不是官方原話</li>
+          <li>D. 維基百科的正式條目內容</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>這句話出自非官方創作者頻道 Mosaïk Cristal，是該頻道自己的口語化整理，不是官方定調，收錄目的是讓讀者對照官方說法有沒有被簡化或走樣，對應「C4 名稱由來與跟 TIOR 的分野」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. C4 訓練鎖定的近距離對抗範圍大約是？</p>
+        <ul class="opts">
+          <li>A. 0 到 5 公尺</li>
+          <li>B. 0 到 15 公尺</li>
+          <li>C. 15 到 30 公尺</li>
+          <li>D. 沒有距離限制</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>陸軍官方頻道的士官普及訓練與士官長 Eugénie 側寫都重申 C4 鎖定 0 到 5 公尺近距離對抗（TIOR 則是 0 到 15 公尺，見 CH1），對應「教官體系建立」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. 促成法軍轉向高強度近戰訓練的背景因素，下列何者「不是」課程提到的？</p>
+        <ul class="opts">
+          <li>A. 2015 年巴黎系列恐攻後長期部署本土</li>
+          <li>B. 海外戰場交戰條件日趨嚴苛</li>
+          <li>C. 俄烏戰爭促使歐洲國家重新評估防衛能量</li>
+          <li>D. 因應太空戰的新型態威脅</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>課程提到的背景因素是 2015 年恐攻後長期部署本土、海外戰場條件日趨嚴苛，以及俄烏戰爭促使歐洲重新評估防衛能量，沒有提到太空戰，對應「從海外作戰經驗到 ROE：轉向高強度的背景」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>這章是概論與背景，沒有直接對應的招式練習。對高強度近身格鬥的實際體驗有興趣，可以留意標榜實戰或防身取向的拳擊、泰拳或綜合格鬥課程，選擇教練具備正式認證的場館。</p>
+      <p class="safety">高強度對抗訓練的受傷風險比一般健身課程高，入門前務必先確認自己的體能與健康狀況適合。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH4 ================= -->
+  <section class="chapter" id="ch4">
+    <span class="chapter-code">CH4</span>
+    <h2>C4 實戰：全副武裝格鬥與持槍近戰</h2>
+    <div class="reading">
+      <p>C4 的持槍近戰基本功，教學標竿還是 Major Gérald。外籍兵團官方頻道上，他示範倒地、前後翻滾時持續護住武器的動作邏輯——徒手基本功收在 CH2，持槍版本收在這裡，合看才是完整的「從徒手延伸到持槍」。跨體系對照上，美軍官方頻道 GoArmy 的 Anderson 少校講解美軍 Combatives，強調「鍛鍊士兵精神，不只是體能」；這是非法軍體系：Combatives 源自現代陸軍格鬥計畫（MACP），以巴西柔術地面纏鬥為核心，C4 源自 TIOR 並融合泰拳、Krav Maga、柔術，更強調站立近距離的武器整合。</p>
+      <p>全副武裝、高強度疲勞狀態的訓練實況，紀錄在第 1 外籍騎兵團（1er REC，Régiment Étranger de Cavalerie，騎兵團）馬賽近郊 Mont-Rose 的突擊訓練中心。影片分段清楚：「戰士精神」、「侵略性」、「反射動作」，呈現體能透支狀態下維持反應的實戰化訓練，跟持槍基本功是互補關係。美軍 MACP 官方頻道同樣是跨體系對照，凸顯 C4 是法軍自己在 TIOR 基礎上發展的體系，不是套用美軍那一套。</p>
+      <p>C4 教官認證不是單一單位個案。第 1 傘兵獵人團（1er RCP）與第 27 山地獵兵營（27e BCA）兩個兵科不同的團級單位，都各自留下 C4 教官班訓練紀錄，訓練場景高度一致，證明是同一套全軍統一的認證流程在不同單位執行。對照組是美軍駐科威特的部隊駐地訓練紀實，敘事焦點放在單一士兵的個人故事，跟法軍聚焦制度流程本身的角度明顯不同。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. Major Gérald 持槍近戰基本功教學的核心重點是什麼？</p>
+        <ul class="opts">
+          <li>A. 射擊精準度</li>
+          <li>B. 遠距離狙擊技巧</li>
+          <li>C. 倒地與翻滾時持續護住武器</li>
+          <li>D. 空手奪槍</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>Major Gérald 逐一拆解倒地、前後翻滾時如何持續護槍的動作邏輯，對應「持槍近戰基本功：Major Gérald 教學標竿」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. 美軍 Combatives（MACP）以哪種技術為核心，跟 C4 的站立近距離武器整合形成對照？</p>
+        <ul class="opts">
+          <li>A. 泰拳站立打擊</li>
+          <li>B. 劍道</li>
+          <li>C. 空手道</li>
+          <li>D. 巴西柔術地面纏鬥</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>美軍 Combatives 源自 MACP，以巴西柔術地面纏鬥為核心；C4 源自 TIOR 並融合泰拳、Krav Maga、柔術，更強調站立近距離的武器整合，兩者是不同體系，對應「持槍近戰基本功」小節的跨體系對照。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. 課程收錄美軍 Combatives 訓練影片的目的是？</p>
+        <ul class="opts">
+          <li>A. 提供跨體系對照，凸顯 C4 是法軍自己發展出的體系</li>
+          <li>B. 暗示美軍與法軍是同一套訓練邏輯</li>
+          <li>C. 證明美軍體系比法軍先進</li>
+          <li>D. 取代 CH4 主課內容</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>收錄理由是提供一個有正式名稱、正式教育體系的外國對照組，凸顯 C4 是法軍自己在 TIOR 基礎上發展出的體系，不是套用美軍那一套，也不是比較優劣，對應「持槍近戰基本功」與「全副武裝高強度格鬥」兩小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. 1er REC 的全名與兵科屬性是？</p>
+        <ul class="opts">
+          <li>A. 第 1 外籍步兵團，步兵</li>
+          <li>B. 第 1 外籍騎兵團，騎兵</li>
+          <li>C. 第 1 傘兵獵人團，傘兵</li>
+          <li>D. 第 1 外籍傘兵團，傘兵</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>1er REC 全名 Régiment Étranger de Cavalerie，是第 1 外籍騎兵團，對應「全副武裝高強度格鬥：外籍兵團突擊訓練中心紀實」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 第 1 傘兵獵人團（1er RCP）與第 27 山地獵兵營（27e BCA）都各自執行 C4 教官班訓練，這個事實最能證明什麼？</p>
+        <ul class="opts">
+          <li>A. 只有傘兵才練 C4</li>
+          <li>B. 山地兵不需要 C4 訓練</li>
+          <li>C. 兩個單位在互相競爭</li>
+          <li>D. C4 教官認證是全軍性制度，不是單一單位的個別做法</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>兩個兵科不同的團級單位都留下同款教官班紀錄，證明這是同一套全軍統一的認證流程在不同單位執行，對應「教官班全副武裝實戰演練：兩個團級單位的沉浸紀錄」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. Mont-Rose 突擊訓練中心影片裡「侵略性」（AGRESSIVITÉ）這個訓練科目段的定位是？</p>
+        <ul class="opts">
+          <li>A. 純粹的體能測驗</li>
+          <li>B. 只針對新兵的心理輔導</li>
+          <li>C. 全副武裝高強度疲勞狀態下的訓練科目之一</li>
+          <li>D. 跟持槍近戰無關的獨立課程</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>影片章節分段依序是戰士精神、侵略性、反射動作，都是全副武裝、體能透支狀態下維持反應的實戰化訓練科目，對應「全副武裝高強度格鬥：外籍兵團突擊訓練中心紀實」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>徒手格鬥基本功（距離控制、護身倒地）的地基，可以從合格的柔道、柔術、拳擊或泰拳道館練起。但涉及持槍近戰與武器操作的部分，超出一般武術館所能教的範圍，只能透過合法的軍警體系或受認證的專業戰術訓練機構學習。</p>
+      <p class="safety">任何情況下都不要用真槍械模擬近戰動作，武器操作只能在受監督的合法環境下進行。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH5 ================= -->
+  <section class="chapter" id="ch5">
+    <span class="chapter-code">CH5</span>
+    <h2>小部隊戰術基礎</h2>
+    <div class="reading">
+      <p>小部隊戰術從最小的編組單位開始。法語戰術訓練頻道 Khimaira Strategy Tactics 講三人小組（trinôme）在密閉空間交戰時怎麼分配角度、溝通與協調——這是法軍近身戰鬥小部隊編組的核心單位之一，頻道說明強調目標是理解動作背後邏輯，不是給一套固定公式。姊妹作接著講走廊線形空間的交戰邏輯。兩人小組（binôme）遭遇伏擊時的反應與相互掩護，由戰術品牌 UF PRO 自家頻道示範：兩人各自的第一個反應動作、誰先開火誰先移動。</p>
+      <p>隊形分類，美國陸軍 ROTC 課綱教材講得最完整：楔形（wedge）跟縱隊（file）兩種火力組隊形，加上縱隊、橫隊、散開三種班級隊形——這是美軍通識教材，不是法軍原文，用來建立語彙，可跟法軍戰鬥班（groupe de combat）的隊形邏輯對照。法國陸軍官方頻道 2015 年的第一人稱沉浸短片，呈現法軍戰鬥班實際場景裡的移動節奏與間距。</p>
+      <p>火力與機動的核心概念是跳躍掩護前進（bounding overwatch）：一組維持觀察掩護，另一組前進到下一個掩蔽點再互換角色。美國民間戰術訓練公司 Max Velocity Tactical 用沙盤模型示範這套交替節奏，比真人拍攝更容易看清楚隊形與位置關係——這正是後面城鎮戰單元「固定—機動—戰鬥」說法的基礎版本。對照組是 2016 年美國海軍陸戰隊在吉布地拍攝的官方戰鬥攝影，提醒讀者這是美軍體系，跟法軍 binôme/trinôme 編組邏輯不完全相同。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. trinôme 跟 binôme 分別指的是？</p>
+        <ul class="opts">
+          <li>A. 三人小組跟兩人小組</li>
+          <li>B. 三人小組跟四人小組</li>
+          <li>C. 兩人小組跟四人小組</li>
+          <li>D. 都是指同一種編組</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>trinôme 是三人戰鬥小組，binôme 是兩人戰鬥小組，對應「法軍二人／三人戰術編組：binôme 與 trinôme」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. 三人小組進入一個丁字型走廊路口，最容易出現的錯誤是什麼？</p>
+        <ul class="opts">
+          <li>A. 三人平均分配觀察角度</li>
+          <li>B. 三人各自走不同路線</li>
+          <li>C. 兩人同時鎖定同一個方向，留下另一側死角沒人顧</li>
+          <li>D. 全員停止不動</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>這是「法軍二人／三人戰術編組」小節點名的常見錯誤：兩人同時看同一個方向，另一側死角沒人顧。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. 楔形（wedge）跟縱隊（file）是屬於哪個層級的隊形分類？</p>
+        <ul class="opts">
+          <li>A. 班級隊形</li>
+          <li>B. 營級隊形</li>
+          <li>C. 旅級隊形</li>
+          <li>D. 火力組隊形</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>美軍 ROTC 教材裡楔形與縱隊是火力組隊形，縱隊、橫隊、散開才是班級隊形，對應「戰鬥班與隊形：groupe de combat、fire team formations」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. 跳躍掩護前進（bounding overwatch）的核心原則是？</p>
+        <ul class="opts">
+          <li>A. 兩組同時移動，加快速度</li>
+          <li>B. 一組移動時另一組維持觀察與火力掩護，輪流交替</li>
+          <li>C. 全員固定不動，等待支援</li>
+          <li>D. 只有班長一人負責移動</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>Max Velocity Tactical 的沙盤示範講的正是移動中一組維持觀察掩護、另一組前進到定位再互換角色，對應「火力與機動：跳躍掩護前進」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 課程收錄美軍 ROTC 隊形教材的目的是什麼？</p>
+        <ul class="opts">
+          <li>A. 建立隊形分類的基本語彙，跟法軍 groupe de combat 邏輯對照，這是美軍通識教材非法軍原文</li>
+          <li>B. 因為這是法軍官方教材</li>
+          <li>C. 證明美軍隊形比法軍好</li>
+          <li>D. 取代主課內容</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>這份教材是美軍體系的通識教材，不是法軍原文，用來建立隊形分類的基本語彙，可以跟法軍戰鬥班隊形邏輯互相對照，對應「戰鬥班與隊形」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. Max Velocity Tactical 用沙盤模型示範跳躍掩護前進，這個方法相對於真人拍攝的優點是什麼？</p>
+        <ul class="opts">
+          <li>A. 比較便宜</li>
+          <li>B. 可以偽裝身分</li>
+          <li>C. 更容易看清楚隊形跟位置關係</li>
+          <li>D. 不需要教官</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>沙盤模型用士兵公仔示範動線與交替節奏，比真人拍攝更容易看清楚隊形跟位置關係，對應「火力與機動：跳躍掩護前進」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>想體驗 binôme、trinôme 這類小部隊編組與跳躍掩護前進的協同節奏，可以參加合法的戰術訓練課程或生存遊戲（airsoft）場域——這類場域用模擬彈，能實際走隊形跟溝通，但學不到真實交戰的心理壓力。</p>
+      <p class="safety">生存遊戲活動務必配戴合格護目裝備，遵守場域安全規則。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH6 ================= -->
+  <section class="chapter" id="ch6">
+    <span class="chapter-code">CH6</span>
+    <h2>法軍城鎮作戰與 CENZUB</h2>
+    <div class="reading">
+      <p>CENZUB（城鎮戰行動訓練中心）是法軍高強度城鎮戰訓練的核心基地，位於法國上法蘭西大區的西松訥（Sissonne），隸屬第 94 步兵團，正式名稱 CENZUB-94e RI。訓練有即時監控機制：CERBERE 系統靠互動地圖、攝影機記錄，加上煙霧、音效等模擬特效即時追蹤；對抗部隊 Forad 專門扮演敵軍，裝備包含 AMX-30 戰車排、配 12.7mm 機槍的 Probot 機器人，以及 Avatar 武裝無人機。2013 年國防部官方影片說明，CENZUB 訓練的對象是諸兵種合成戰術分隊（SGTIA），是軍事規劃裡的優先項目之一。</p>
+      <p>國防部官方節目《Journal de la Défense》（JDEF）用一整集講「為什麼城鎮戰特別難打」：開場點出真實城鎮戰的城市——史達林格勒、馬里烏波爾、巴赫姆特、塞拉耶佛、格羅茲尼、加奧、摩蘇爾、拉卡，訪談參與過城鎮戰的軍人與平民。同系列另一集談「陸軍的未來戰鬥」，點名高強度衝突、混合威脅、數位革命三個環境變化。</p>
+      <p>CENZUB 的訓練設計邏輯，在第 16 獵兵營（16e BCP）進駐兩週受訓的官方紀錄裡講得最具體。對手是常駐對抗部隊 Forad，片子強調 Forad「要讓自己輸，才能讓受訓部隊贏」的角色設定。訓練還有一個具體設計：每場戰鬥至少打兩次，第一次刻意讓連長脫離部隊，只能透過班長回報跟無線電通聯掌握戰況，藉此檢驗回報準確度。片尾點出：城鎮戰場常沒有視覺聯繫，班長的回報就是連長的眼睛。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. CENZUB 位於哪裡、隸屬哪個單位？</p>
+        <ul class="opts">
+          <li>A. 巴黎近郊，隸屬憲兵</li>
+          <li>B. 馬賽近郊，隸屬外籍兵團</li>
+          <li>C. 里昂近郊，隸屬空軍</li>
+          <li>D. 西松訥，隸屬第 94 步兵團</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>CENZUB 位於西松訥（Sissonne），正式名稱 CENZUB-94e RI，隸屬第 94 步兵團，對應「CENZUB 訓練中心：設施與定位」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. CERBERE 系統的功能是？</p>
+        <ul class="opts">
+          <li>A. 互動地圖、攝影機記錄、模擬特效等即時監控</li>
+          <li>B. 提供士兵武器彈藥</li>
+          <li>C. 負責後勤補給</li>
+          <li>D. 訓練心理諮商</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>CERBERE 系統靠互動地圖、攝影機記錄，加上煙霧、音效等模擬特效即時追蹤訓練過程，對應「CENZUB 訓練中心」小節裡的訓練系統介紹。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. 對抗部隊 Forad 在訓練中扮演的角色設定是？</p>
+        <ul class="opts">
+          <li>A. 永遠要贏，展現最強戰力</li>
+          <li>B. 只負責觀察不參與交戰</li>
+          <li>C. 要讓自己輸，才能讓受訓部隊贏</li>
+          <li>D. 隨機決定輸贏</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>16e BCP 演訓實錄片子強調 Forad「要讓自己輸，才能讓受訓部隊贏」的角色設定，對應「16e BCP 在 CENZUB 的演訓實錄」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. CENZUB 訓練的對象，官方定位是哪一種戰術分隊？</p>
+        <ul class="opts">
+          <li>A. 單一步兵排</li>
+          <li>B. 諸兵種合成戰術分隊（SGTIA）</li>
+          <li>C. 特種部隊獨立小組</li>
+          <li>D. 憲兵治安分隊</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>2013 年國防部官方影片說明 CENZUB 訓練的對象是諸兵種合成戰術分隊（SGTIA），對應「CENZUB 訓練中心：設施與定位」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 16e BCP 受訓時，為什麼第一次戰鬥要刻意讓連長脫離部隊行動？</p>
+        <ul class="opts">
+          <li>A. 懲罰連長</li>
+          <li>B. 節省訓練經費</li>
+          <li>C. 測試連長的體能</li>
+          <li>D. 檢驗班長回報的準確度，因為城鎮戰場常沒有視覺聯繫</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>片尾點出城鎮戰場常常沒有視覺聯繫，班長的回報就是連長的眼睛，這個訓練設計正是為了檢驗回報準確度，對應「16e BCP 在 CENZUB 的演訓實錄」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. JDEF《在城裡戰鬥》開場點名的城市，下列何者「不在」影片提到的名單裡？</p>
+        <ul class="opts">
+          <li>A. 東京</li>
+          <li>B. 史達林格勒</li>
+          <li>C. 摩蘇爾</li>
+          <li>D. 馬里烏波爾</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>影片點名的城市是史達林格勒、馬里烏波爾、巴赫姆特、塞拉耶佛、格羅茲尼、加奧、摩蘇爾、拉卡，沒有東京，對應「JDEF 官方節目：城鎮戰鬥實況與未來」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>CENZUB 是法軍自己的訓練設施，一般人無法進入受訓。想接近城鎮戰場景的訓練節奏，可以參加設有城鎮戰模擬場地的生存遊戲場域，或報名合法的戰術訓練課程體驗類似的通訊與回報流程。</p>
+      <p class="safety">模擬訓練終究不是實戰，生存遊戲的經驗不能直接等同於真實作戰能力。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH7 ================= -->
+  <section class="chapter" id="ch7">
+    <span class="chapter-code">CH7</span>
+    <h2>MOUT 城鎮作戰原則</h2>
+    <div class="reading">
+      <p>這一章的教學來源全部是美軍與北約的訓練紀實，不是法軍體系，原則可跨體系參考。城鎮地形最基本的特性是視野被切碎、交戰距離被壓縮。2016 年北約「Anakonda 16」演習期間，美、波蘭、加拿大、英國四國士兵在波蘭 Wędrzyn 的同一座 MOUT（Military Operations on Urbanized Terrain）訓練城鎮裡演練，呈現城鎮地形對哪一國部隊都一樣不留餘地。陸戰隊 India Company 在日本 Camp Fuji 的系列報導，從訓練村內部視角補足街道寬度與建物間距的空間比例。</p>
+      <p>建築物接近的通用原則，美軍官方招募頻道 GoArmy 的短片說得最直接：士兵怎麼溝通、怎麼安全進入建築物、怎麼保護同袍，片中附章節標記：室內清房（Room Clearing）跟建築物清查（Building Clearing）。核心是「誰進去、誰留在外面掩護」要在踏進門口之前就講清楚。101 空降師在 Fort Polk 聯合戰備訓練中心（JRTC）的突入演練，把這個原則放大到整排規模，可見多條接近路線分散推進。</p>
+      <p>城鎮戰為什麼最難打，31 陸戰遠征隊的攻守對抗演練提供答案：攻守兩方都困在同一種被切碎的空間裡，不是靠兵力或火力能繞開的限制。城鎮戰戰術也沒有單一公認的最佳解法——Task &amp; Purpose 對照過美式 MOUT 清房程序跟英軍 FIBUA（Fighting in Built-Up Areas）方法論，兩派各有現役與退役教官支持，選哪一種取決於任務型態、對手意圖與可用兵力，是戰術判斷，不是能分對錯的知識問題。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. 本章教學來源的性質是？</p>
+        <ul class="opts">
+          <li>A. 全部是法軍官方頻道</li>
+          <li>B. 全部是美軍與北約的訓練紀實，非法軍體系</li>
+          <li>C. 一半法軍一半美軍</li>
+          <li>D. 全部是民間商業頻道</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>「城鎮地形的特性」小節開頭已註明本單元主課與延伸片皆為美軍/北約訓練紀實，非法軍體系。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. MOUT 是什麼的縮寫？</p>
+        <ul class="opts">
+          <li>A. Military Offensive Urban Tactics</li>
+          <li>B. Multi-Objective Urban Training</li>
+          <li>C. Modern Operations Unit Training</li>
+          <li>D. Military Operations on Urbanized Terrain</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>MOUT 全名 Military Operations on Urbanized Terrain（城鎮化地形軍事行動），對應「城鎮地形的特性：視野被切碎、距離被壓縮」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. GoArmy 影片裡強調「誰進去、誰留在外面掩護」應該在什麼時候決定？</p>
+        <ul class="opts">
+          <li>A. 進門之後</li>
+          <li>B. 交戰結束後</li>
+          <li>C. 踏進門口之前</li>
+          <li>D. 不需要決定，臨場反應即可</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>這是「建築物接近原則：溝通與安全進入」小節的核心：進門前的分工要事先講清楚，不是進門後才決定。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. 31 陸戰遠征隊實兵對抗演練呈現的重點是？</p>
+        <ul class="opts">
+          <li>A. 攻守兩方都困在同一種空間裡，城鎮戰特有的限制不是靠兵力火力能繞開的</li>
+          <li>B. 只有進攻方受地形限制</li>
+          <li>C. 防守方永遠佔優勢</li>
+          <li>D. 城鎮戰跟開闊地作戰沒有差異</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>攻守雙方對抗演練呈現的正是攻守兩方都困在同一種地形限制裡，對應「城鎮戰為何是最難的戰場」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. FIBUA 是哪個體系的清房方法論，跟美式 MOUT 形成對照？</p>
+        <ul class="opts">
+          <li>A. 法軍</li>
+          <li>B. 英軍（Fighting in Built-Up Areas）</li>
+          <li>C. 德軍</li>
+          <li>D. 俄軍</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>FIBUA（Fighting in Built-Up Areas）是英軍的清房方法論，Task &amp; Purpose 的報導拿它跟美式 MOUT 對照，對應「城鎮戰為何是最難的戰場」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. 課程對「動態突入還是慎重清房哪個才對」這個問題的立場是？</p>
+        <ul class="opts">
+          <li>A. 動態突入絕對正確</li>
+          <li>B. 慎重清房絕對正確</li>
+          <li>C. 課程沒有討論這個問題</li>
+          <li>D. 沒有標準答案，取決於任務型態、對手意圖與可用兵力，是戰術判斷</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>兩派各有現役與退役教官支持，沒有官方文件定於一尊，這是課程在「這門課的立場」明白表態的一點，對應「城鎮戰為何是最難的戰場」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>想練習建築物接近與城鎮地形判讀的原則，合法的戰術訓練課程或設有城鎮戰場地的生存遊戲場域是可行的起點。體能面向的城鎮機動（快速移動、負重、地形適應）可以靠一般體能與敏捷訓練課程打底。</p>
+      <p class="safety">這章的內容全部來自美軍/北約體系，套用到其他法律環境或訓練場域前，務必先確認當地規範是否相符。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH8 ================= -->
+  <section class="chapter" id="ch8">
+    <span class="chapter-code">CH8</span>
+    <h2>CQB 基礎</h2>
+    <div class="reading">
+      <p>CQB（近距離戰鬥）這章的教學來源全部是民間頻道，不是官方或政府機構。切餅（pie-ing）是進入前判斷空間角度的基本動作：Hollow Point Group 把流程拆成切餅初始化、stop-look-listen-smell 四步驟確認、進入與武器操作銜接、進房後動作——重點是腳步帶動視線，逐步收窄切割角度。單人清房的幾何角度判斷，由 UF PRO 頻道示範 Eli Feildboy（Project Gecko 創辦人）開發的 ITCQB 系統，說明單兵技巧怎麼銜接團隊戰術。</p>
+      <p>破門與清房的基礎流程，槍枝零售商頻道 ClassicFirearms 邀請 Active Crisis Consulting 教官示範最完整：責任區分配、進門後第一時間該看哪裡、清空房間後怎麼確認再往下一間走。Garand Thumb 的入門引子片提醒直接——這支片不會讓人變成清房專家，清房「看似簡單、實則複雜」，只是給後續訓練打底；片中置入的贊助商 Orion Training Group，正是 CH9 幾支延伸片的來源頻道。GunThots 則示範怎麼用 airsoft 裝備練習居家防衛清房基礎。</p>
+      <p>清房有兩種相互競爭的哲學：動態清房（dynamic）強調速度，慎入清房（deliberate）強調逐步確認。HRT Tactical Gear 的講者有 6 年軍旅與 SWAT 經歷，挑戰「動態清房永遠比較好」這個常見假設，討論什麼條件下慎入清房才更合理。這個取捨沒有標準答案，英軍退役教官在 Hades Airsoft 頻道逐段講評 airsoft 學員清房表現，拆解進門、轉角、角度判斷跟團隊溝通上的實際失誤。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. 切餅（pie-ing）動作的核心原則是？</p>
+        <ul class="opts">
+          <li>A. 腳步帶動視線，逐步收窄切割角度</li>
+          <li>B. 身體先衝進空間再判斷角度</li>
+          <li>C. 完全不移動，原地觀察</li>
+          <li>D. 只用眼睛掃視，不移動腳步</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>Hollow Point Group 教學片的核心是腳步引導視線、逐步收窄切割角度，對應「CQB 核心原則：切餅、進入與武器操作銜接」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. stop-look-listen-smell 四步驟確認發生在進入建築物的哪個階段？</p>
+        <ul class="opts">
+          <li>A. 進入之後</li>
+          <li>B. 清空房間之後</li>
+          <li>C. 進入之前</li>
+          <li>D. 撤離時</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>四步驟確認是進入前的動作，對應「CQB 核心原則」小節的章節時間戳安排。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. 動態清房（dynamic）跟慎入清房（deliberate），哪一種是「絕對正確」的做法？</p>
+        <ul class="opts">
+          <li>A. 動態清房永遠正確</li>
+          <li>B. 沒有絕對正確答案，取決於條件判斷</li>
+          <li>C. 慎入清房永遠正確</li>
+          <li>D. 兩者完全相同，沒有差異</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>HRT Tactical Gear 挑戰的正是「動態清房永遠比較好」這個常見假設，強調取捨要看條件，對應「動態清房 vs 慎入清房：兩種清房哲學的取捨」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. UF PRO 頻道示範的 ITCQB 系統由誰開發？</p>
+        <ul class="opts">
+          <li>A. Major Gérald</li>
+          <li>B. Nick（HRT Tactical Gear）</li>
+          <li>C. 英軍退役教官</li>
+          <li>D. Eli Feildboy（Project Gecko 創辦人）</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>ITCQB（Immediate Threat CQB）由 Eli Feildboy 開發，對應「CQB 核心原則」小節裡「單人清房的幾何角度」延伸片。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 本章教學來源的性質是？</p>
+        <ul class="opts">
+          <li>A. 全部是官方軍方頻道</li>
+          <li>B. 全部是法軍頻道</li>
+          <li>C. 全部是民間 CQB 教學或活動實錄頻道，非官方或政府來源</li>
+          <li>D. 全部是學術研究機構</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>本章三個小節開頭都註明主課與延伸片皆為民間頻道製作，不是官方或政府來源。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. Garand Thumb 入門引子片對自己內容的定位是？</p>
+        <ul class="opts">
+          <li>A. 只是給後續訓練打底的入門引子，不會讓人變成專家</li>
+          <li>B. 讓觀眾看完就變成清房專家</li>
+          <li>C. 完整取代正式訓練課程</li>
+          <li>D. 專為法軍受訓學員設計</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>片頭原話講清房「看似簡單、實則複雜」，明講這支片不會讓人變成清房專家，對應「破門與清房的基礎流程」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>CQB 的切餅與清房流程，合法的戰術訓練課程或生存遊戲場域都有機會實際走一次動線，務必找有經驗的教官帶隊。</p>
+      <p class="safety">清房動作牽涉武器指向，務必在受監督的模擬環境（訓練用彈或空槍）下進行，由有經驗的教官帶隊。</p>
+    </div>
+  </section>
+
+  <!-- ================= CH9 ================= -->
+  <section class="chapter" id="ch9">
+    <span class="chapter-code">CH9</span>
+    <h2>CQB 團隊協同與綜合</h2>
+    <div class="reading">
+      <p>團隊協同的核心是角色分工：誰負責看哪裡。本章教學來源與 CH8 相同，全部是民間商業頻道，不是官方機構。戰術裝備品牌 UF PRO 與美國陸軍退役綠扁帽 Kawa Mawlayee 合作的教學系列，拆解二人與四人隊形怎麼處理 corner-fed（角落開口）跟 center-fed（中央開口）兩種房型，每個角色的溝通與決策邏輯都講得很細。四人隊形裡前兩人進門後，第三、第四人要做什麼——商業訓練頻道 Orion Training Group 說明：要檢查中央區域、掃視隊友視野死角、支援清空沒被看到的角落（片子先講清楚簡化假設：不考慮後方警戒等次要因素）。台視新聞報導過國軍特戰部隊六人菁英小組的分工——由前進管制官率隊，配合爆破手、狙擊手；這是台灣國軍新聞報導，不是法軍體系。</p>
+      <p>隊形節奏跟非語言溝通容易被忽略。Orion Training Group 專講非語言信號系統：團隊怎麼用手勢、眼神接觸取代口語溝通，片頭說明這不是唯一標準做法，只是該團隊慣用的方式。人數更少時分工也要調整：同一頻道的兩人小組清房教學強調，只有兩個人時，每個人都要放棄一部分安全冗餘，因為原本由更大團隊分攤的任務現在只能兩人分攤。</p>
+      <p>從單兵到團隊的綜合回顧，教學資源網站 Army Flashcards 的入門教材把班級巡邏編組跟清房、CQB 原則銜接起來，適合放在最後複習。中文軍事科普節目《軍武小尖兵》介紹城鎮作戰的特性、型態跟傳統野戰的差異，呈現國軍城鎮戰訓練方式與發展方向——這是通識性質的科普節目，不是逐步教學片，提醒讀者 CQB 只是城鎮作戰整體場景裡的一環。</p>
+    </div>
+
+    <h3>章末測驗</h3>
+    <ol class="quiz">
+      <li class="quiz-item">
+        <p class="q">1. corner-fed 跟 center-fed 指的是什麼？</p>
+        <ul class="opts">
+          <li>A. 兩種武器類型</li>
+          <li>B. 兩種隊形速度</li>
+          <li>C. 兩種通訊頻道</li>
+          <li>D. 兩種房間開口位置（角落開口／中央開口）</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>corner-fed（角落開口）跟 center-fed（中央開口）是兩種房型分類，對應「團隊角色分工：誰負責看哪裡」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">2. 四人隊形裡，前兩人進門後，第三、第四人的主要任務是？</p>
+        <ul class="opts">
+          <li>A. 立即撤退</li>
+          <li>B. 檢查中央區域、掃視隊友視野死角、支援清空沒被看到的角落</li>
+          <li>C. 只負責攜帶裝備</li>
+          <li>D. 留在門外不進入</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>Orion Training Group 的教學片說明第三、第四人要檢查中央區域、掃視死角、支援清空角落，對應「團隊角色分工」小節的延伸片。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">3. 國軍六人菁英小組由前進管制官率隊，配合爆破手、狙擊手，這個分工邏輯的來源是？</p>
+        <ul class="opts">
+          <li>A. 台灣新聞媒體對國軍特戰部隊的報導，非法軍體系</li>
+          <li>B. 法軍官方訓令</li>
+          <li>C. 美軍 MACP 計畫</li>
+          <li>D. Orion Training Group 教材</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：A</strong></p>
+            <p>這是台視新聞 TTV NEWS 的報導，性質是新聞報導而非教學片，也不是法軍體系，對應「團隊角色分工」小節裡「國軍六人小組的實際分工」延伸片。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">4. Orion Training Group 的非語言信號系統影片，片頭特別強調的是？</p>
+        <ul class="opts">
+          <li>A. 這是唯一標準做法，所有團隊都該遵守</li>
+          <li>B. 非語言信號完全沒有必要</li>
+          <li>C. 這只是該團隊慣用的幾種方式，不是唯一標準做法</li>
+          <li>D. 只適用於四人以上團隊</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：C</strong></p>
+            <p>片頭說明這不是唯一標準做法，只是這個團隊慣用的幾種方式，並補充其他團隊有不同做法，對應「隊形節奏與非語言溝通」小節。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">5. 兩人小組（相對四人小組）清房時，課程強調的取捨是？</p>
+        <ul class="opts">
+          <li>A. 兩人小組比四人小組更安全</li>
+          <li>B. 每人都要放棄一部分安全冗餘，因為任務只能兩人分攤</li>
+          <li>C. 兩人小組不需要分工</li>
+          <li>D. 兩人小組速度一定比較慢</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：B</strong></p>
+            <p>兩人小組清房教學強調每人都要放棄一部分安全冗餘，因為原本由更大團隊分攤的任務現在只能兩人分攤，對應「隊形節奏與非語言溝通」小節的延伸片。</p>
+          </div>
+        </details>
+      </li>
+      <li class="quiz-item">
+        <p class="q">6. 《軍武小尖兵》這支中文軍事科普節目的性質是？</p>
+        <ul class="opts">
+          <li>A. 法軍官方教學片</li>
+          <li>B. 國軍官方訓練教材</li>
+          <li>C. 學術論文</li>
+          <li>D. 通識性質的科普節目，非法軍體系，不是逐步教學片</li>
+        </ul>
+        <details class="ans"><summary>看答案與解析</summary>
+          <div class="body">
+            <p><strong>答案：D</strong></p>
+            <p>這是中文軍事科普節目，非法軍體系，適合當作 CQB 主題以外的場景補充，對應「從單兵到團隊：綜合回顧」小節。</p>
+          </div>
+        </details>
+      </li>
+    </ol>
+
+    <h3>想練這章，去哪找</h3>
+    <div class="practice">
+      <p>團隊角色分工與非語言溝通，最適合在合法的戰術訓練課程或生存遊戲隊伍裡累積，這需要固定隊友反覆磨合，不是看一次教學片就能上手。</p>
+      <p class="safety">團隊行動中的武器指向與溝通失誤是常見的風險，新手應該從人數少、節奏慢的場次開始練習，並確保有經驗者在場督導。</p>
+    </div>
+  </section>
+
+  <!-- ================= 附錄 ================= -->
+  <section class="appendix" id="glossary">
+    <h2>附錄：名詞表與官方來源</h2>
+
+    <h3>名詞表</h3>
+    <dl class="glossary">
+      <dt>TIOR</dt>
+      <dd>全稱 Techniques d'Interventions Opérationnelles Rapprochées（近身作戰介入技術）。法軍現行的近身格鬥制度，取代二戰式的 CAC。核心設計是依對手攻擊強度分級回應，適用於 0 到 15 公尺範圍內，由 C4 補強（不是取代）。</dd>
+
+      <dt>CAC</dt>
+      <dd>Combat au Corps à Corps（近身格鬥）。二戰式的舊制度名稱，已被 TIOR 取代成為現行制度。</dd>
+
+      <dt>C4</dt>
+      <dd>全名依訓令與官網拼法為「combat corps à corps adapté aux combats de haute intensité」（官方影片描述欄的寫法多一個 au 字，指同一套系統）。自 2008 年在 TIOR 基礎上發展，鎖定 0 到 5 公尺近距離對抗，沒有禁止的攻擊部位。</dd>
+
+      <dt>ROE</dt>
+      <dd>使用武力的法律框架與交戰規則。近身戰鬥牽涉等比例回應原則，實際操作務必符合任務授權與所在法律環境。</dd>
+
+      <dt>moniteur / instructeur</dt>
+      <dd>法軍體系裡的持證教官。TIOR 與 C4 各自有教官認證流程；課程收錄的官方影片提到 TIOR 教官結訓後負責單位裡的基礎訓練模組。</dd>
+
+      <dt>CENZUB</dt>
+      <dd>城鎮戰行動訓練中心，正式名稱 CENZUB-94e RI，位於西松訥（Sissonne），隸屬第 94 步兵團，是法軍高強度城鎮戰訓練的核心基地。</dd>
+
+      <dt>CERBERE</dt>
+      <dd>CENZUB 的即時監控系統，靠互動地圖、攝影機記錄，加上煙霧、音效等模擬特效追蹤訓練過程。</dd>
+
+      <dt>Forad</dt>
+      <dd>CENZUB 常駐的對抗部隊，專門扮演敵軍，裝備包含 AMX-30 戰車排、Probot 機器人與 Avatar 武裝無人機。</dd>
+
+      <dt>SGTIA</dt>
+      <dd>諸兵種合成戰術分隊，是 CENZUB 訓練鎖定的對象。</dd>
+
+      <dt>1er REC</dt>
+      <dd>Régiment Étranger de Cavalerie，第 1 外籍騎兵團，騎兵兵科單位。</dd>
+
+      <dt>MACP</dt>
+      <dd>Modern Army Combatives Program（現代陸軍格鬥計畫），美軍的近戰訓練體系，以巴西柔術地面纏鬥為核心，跟法軍 C4 是不同體系，課程收錄作跨體系對照，非法軍體系。</dd>
+
+      <dt>MSAA</dt>
+      <dd>法國憲兵（Gendarmerie）自己的近身控制術系統，跟陸軍的 TIOR 是不同的命名系統。</dd>
+
+      <dt>binôme</dt>
+      <dd>兩人戰鬥小組，法軍小部隊戰術的基本編組單位之一。</dd>
+
+      <dt>trinôme</dt>
+      <dd>三人戰鬥小組，在密閉空間交戰時負責角度分工與溝通協調。</dd>
+
+      <dt>groupe de combat</dt>
+      <dd>法軍戰鬥班，班層級的戰術編組單位，課程 CH5 以隊形與移動節奏呈現其運作。</dd>
+
+      <dt>MOUT</dt>
+      <dd>Military Operations on Urbanized Terrain（城鎮化地形軍事行動），美軍與北約用語，本課 CH7 的教學來源以這個體系為主，非法軍體系。</dd>
+
+      <dt>FIBUA</dt>
+      <dd>Fighting in Built-Up Areas，英軍的清房方法論，常拿來跟美式 MOUT 對照，兩者沒有公認誰比較好。</dd>
+
+      <dt>CQB</dt>
+      <dd>Close Quarters Battle（近距離戰鬥），CH8、CH9 的主題，教學來源以民間戰術訓練頻道為主。</dd>
+    </dl>
+
+    <div class="sources">
+      <h3>官方來源清單</h3>
+      <p class="note">以下是本課策展時引用的部分官方文件與官方頻道影片，不是 64 支影片的完整清單；每支影片的完整資訊與延伸片，請見課程首頁各章節。</p>
+
+      <h4>法規與官方文件</h4>
+      <ul>
+        <li>Légifrance — INSTRUCTION N° 272286/DEF/RH-AT/SDF（37519 號，2013 年公告，C4 高強度戰鬥近身格鬥訓練訓令）：<a href="https://www.legifrance.gouv.fr/circulaire/id/37519" target="_blank" rel="noopener">legifrance.gouv.fr/circulaire/id/37519</a></li>
+        <li>法國陸軍官方網站 — C4 訓練介紹頁：<a href="https://www.terre.defense.gouv.fr/503e-rt/actualites/entrainement-c4" target="_blank" rel="noopener">terre.defense.gouv.fr/503e-rt/actualites/entrainement-c4</a></li>
+      </ul>
+
+      <h4>官方頻道代表影片（依章節）</h4>
+      <ul>
+        <li>CH1 · Armée de Terre《Le TIOR, plus qu'un sport de combat》：<a href="https://www.youtube.com/watch?v=JxeIob_z1xY" target="_blank" rel="noopener">youtube.com/watch?v=JxeIob_z1xY</a></li>
+        <li>CH1 · Académie militaire des sports de la Défense《TIOR - Techniques d'Interventions Opérationnelles Rapprochées》：<a href="https://www.youtube.com/watch?v=79bgPIYTNSI" target="_blank" rel="noopener">youtube.com/watch?v=79bgPIYTNSI</a></li>
+        <li>CH1 · EUTM RCA《Techniques d'interventions opérationnelles rapprochées》：<a href="https://www.youtube.com/watch?v=SIxruZVfNBA" target="_blank" rel="noopener">youtube.com/watch?v=SIxruZVfNBA</a></li>
+        <li>CH1 · Académie militaire des sports de la Défense《CNSD: le stage instructeur TIOR !》：<a href="https://www.youtube.com/watch?v=PjMNXuM3c2o" target="_blank" rel="noopener">youtube.com/watch?v=PjMNXuM3c2o</a></li>
+        <li>CH2 · French Foreign Legion《Formation combat TIOR avec le #MajorGerald》：<a href="https://www.youtube.com/watch?v=6y4h00DAcR4" target="_blank" rel="noopener">youtube.com/watch?v=6y4h00DAcR4</a></li>
+        <li>CH3 · Armée de Terre《C4 : une lettre et un chiffre pour parler du "combat au corps à corps"》：<a href="https://www.youtube.com/watch?v=A-rAmVYG2Jw" target="_blank" rel="noopener">youtube.com/watch?v=A-rAmVYG2Jw</a></li>
+        <li>CH3 · Armée de Terre《Formation des sous-officiers au C4》：<a href="https://www.youtube.com/watch?v=-I9ZYGF2zfE" target="_blank" rel="noopener">youtube.com/watch?v=-I9ZYGF2zfE</a></li>
+        <li>CH3 · Armée de Terre《Sergent-Chef Eugénie - Instructeur C4》：<a href="https://www.youtube.com/watch?v=o6IG2TUJhgk" target="_blank" rel="noopener">youtube.com/watch?v=o6IG2TUJhgk</a></li>
+        <li>CH6 · Région Hauts-de-France《Découvrez le CENZUB-94e RI…》：<a href="https://www.youtube.com/watch?v=xTuziV-cPao" target="_blank" rel="noopener">youtube.com/watch?v=xTuziV-cPao</a></li>
+        <li>CH6 · Armée de Terre《CENZUB, au cœur de l'entraînement urbain》：<a href="https://www.youtube.com/watch?v=Ss9EenM_XNg" target="_blank" rel="noopener">youtube.com/watch?v=Ss9EenM_XNg</a></li>
+        <li>CH6 · Ministère des Armées《le Cenzub, au cœur de la future programmation militaire》：<a href="https://www.youtube.com/watch?v=fJRBy24a9M8" target="_blank" rel="noopener">youtube.com/watch?v=fJRBy24a9M8</a></li>
+        <li>CH6 · Ministère des Armées《Combattre en ville (#JDEF)》：<a href="https://www.youtube.com/watch?v=iGZn7_MedVE" target="_blank" rel="noopener">youtube.com/watch?v=iGZn7_MedVE</a></li>
+        <li>CH6 · Ministère des Armées《Le combat du futur de l'armée de Terre (#JDEF)》：<a href="https://www.youtube.com/watch?v=tQzLcz_CdhU" target="_blank" rel="noopener">youtube.com/watch?v=tQzLcz_CdhU</a></li>
+        <li>CH6 · Armée de Terre《Combat en zone urbaine - Immersion avec le 16e BCP au CENZUB-94e RI》：<a href="https://www.youtube.com/watch?v=bDdG8JhG3CA" target="_blank" rel="noopener">youtube.com/watch?v=bDdG8JhG3CA</a></li>
+        <li>CH7 · GoArmy《Military Operations in Urban Terrain Training》（美軍官方，非法軍體系）：<a href="https://www.youtube.com/watch?v=FGZ2dJQGotM" target="_blank" rel="noopener">youtube.com/watch?v=FGZ2dJQGotM</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="page-footer">
+    <p>本課程是軍事知識的教育科普整理，不是武術自學教材，不能取代合格教練的指導。近身戰鬥與城鎮作戰涉及使用武力的等比例原則與法律框架，實際操作務必透過合格教練與合法場域進行。影片版權屬於各原始 YouTube 頻道，本站只做策展與導讀，不重製也不轉載。</p>
+    <p><a href="./">← 回課程首頁</a></p>
+  </footer>
+</div>
+
+<script>
+  // 列印時展開所有測驗答案:Chromium 對摺疊 <details> 的隱藏是靠內部 shadow-DOM
+  // slot 處理,單靠 @media print 的 CSS 覆寫蓋不到,只能用 beforeprint/afterprint
+  // 切換 open 屬性。純粹的漸進增強:JS 關閉時,列印只是少了自動展開,不影響閱讀。
+  (function () {
+    var AUTO = "data-auto-opened-for-print";
+    window.addEventListener("beforeprint", function () {
+      document.querySelectorAll("details.ans").forEach(function (d) {
+        if (!d.open) {
+          d.open = true;
+          d.setAttribute(AUTO, "1");
+        }
+      });
+    });
+    window.addEventListener("afterprint", function () {
+      document.querySelectorAll("details.ans[" + AUTO + "]").forEach(function (d) {
+        d.open = false;
+        d.removeAttribute(AUTO);
+      });
+    });
+  })();
+</script>
+</body>
+</html>

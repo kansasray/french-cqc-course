@@ -72,6 +72,7 @@
     "lessonLabel": "主課",
     "assessmentLabel": "自我檢核",
     "unitEvidenceLabel": "實證強度",
+    "evidenceSourceLink": "延伸閱讀",
     "evidenceRows": [
       { "field": "summary", "label": "判定依據" },
       { "field": "caveats", "label": "已知限制／但書" }
@@ -246,7 +247,7 @@
   },
   "footer": {
     "disclaimer": "**本課程是軍事知識的教育科普整理，不是武術自學教材，不能取代合格教練的指導。**近身戰鬥與城鎮作戰涉及使用武力的等比例原則與法律框架，實際操作務必透過合格教練與合法場域進行。影片版權屬於各原始 YouTube 頻道，本站只做策展與導讀，不重製也不轉載，也不收錄真實暴力片段或電玩改編內容。",
-    "credits": "教學影片策展自 YouTube 公開內容，版權屬各原始頻道所有，包含法國陸軍官方頻道、ECPAD（國防部影像製作機構）、JDEF 等媒體報導與民間教學創作者。"
+    "credits": "教學影片策展自 YouTube 公開內容，版權屬各原始頻道所有，包含法國陸軍官方頻道、ECPAD（國防部影像製作機構）、JDEF 等媒體報導與民間教學創作者。講義與章末測驗：french-cqc-course.pages.dev/handbook.html"
   },
   "discussions": {
     "setupNote": "giscus App 尚未安裝到這個 repo，repoId／categoryId 待安裝後用 gh api 取得再回填。",
